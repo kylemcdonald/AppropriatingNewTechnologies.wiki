@@ -1,0 +1,1 @@
+You can inject using a url (like Kyle's example) and also using a form post. Often PHP scripts are vulnerable because by default it doesn't sanitize HTML.
