@@ -1,4 +1,3 @@
-
 __09:37am__ patrick_muth joined the chat room.
 
 __09:37am__ kevinbleich joined the chat room.
