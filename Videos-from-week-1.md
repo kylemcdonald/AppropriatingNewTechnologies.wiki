@@ -1,0 +1,1 @@
+Place a link to your video from the week 1 assignment here.
