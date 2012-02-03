@@ -1,6 +1,6 @@
 Welcome to the class wiki.
 
-## Week 1
+# [[Week 1]]
 
 * [[First Day Chat]]
 
@@ -10,6 +10,6 @@ Welcome to the class wiki.
 
 * [[Videos from Week 1]]
 
-## Week 2
+# [[Week 2]]
 
 * [[Faces in Media Art]]

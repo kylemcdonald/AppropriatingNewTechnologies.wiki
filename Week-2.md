@@ -1,0 +1,109 @@
+This week we're going to talk about faces.
+
+# Class
+
+## Introduction
+
+One of the most salient objects in our day-to-day life is the human face. Faces are so important that the impairment of our face-processing ability is seen as a disorder, called [prosopagnosia](https://en.wikipedia.org/wiki/Prosopagnosia) while unconsciously seeing faces where there are none is an almost universal kind of [pareidolia](https://en.wikipedia.org/wiki/Pareidolia). Without any effort, we maintain a massively multidimensional model that can recognize minor variations in shape and color. One theory says that [color vision evolved in apes to help us empathize](http://www.sciencedaily.com/releases/2006/03/060320221839.htm). Structurally, [Chernoff faces](https://en.wikipedia.org/wiki/Chernoff_faces) use [18 dimensions](http://eagereyes.org/criticism/chernoff-faces) while the Facial Action Coding System (FACS) uses [46 dimensions](https://en.wikipedia.org/wiki/Facial_Action_Coding_System).
+
+When talking about computers vision and faces, there are three major modifiers on the word "face": detection, recognition, and tracking. Each of these has a specific meaning, though they are sometimes used loosely:
+
+1. _Detection_ is a binary classification task. That means it's only about deciding whether something is a face or not. _Detection_ means knowing the difference between a face and a non-face.
+2. _Recognition_ is about association, or naming. _Recognition_ means knowing the difference between my face and your face.
+3. _Tracking_ is about detection, and possibly recognition, over time. _Tracking_ means knowing that the face in this frame of video is the same as the face in the last frame of video.
+
+When you start talking about properties of the face itself, you will also hear:
+
+1. _Pose_ describes the position and orientation of the face.
+2. _Expression_ describes the gesture the face is making.
+
+## History
+
+> Despite the fact that other methods of identification (such as fingerprints, or iris scans) can be more accurate, face recognition has always remains a major focus of research because of its non-invasive nature and because it is people's primary method of person identification. ([Tanzeem Choudhury](http://vismod.media.mit.edu/tech-reports/TR-516/node7.html))
+
+As early as the 1960s, computers were aiding humans with face identification. [Woodrow Bledsoe](https://www.utexas.edu/faculty/council/1998-1999/memorials/Bledsoe/bledsoe.html) was one of the original researchers. In 1959 he worked on letter recognition using photocell mosaics at Sandia Corporation. In 1964/65 he worked with Helen Chan and Charles Bisson on the first face recognition algorithms at Panoramic Research, Inc. The algorithms were based on matching image that were manually marked up, so it worked but didn't scale well. Not very much of this work was published, "because the funding was provided by an unnamed intelligence agency that did not allow much publicity".
+
+In 1988/89 researchers developed techniques for automatically recognizing faces if the face was already aligned and normalized. They used techniques like principal components analysis, and neural networks for classification. In 1991 this technique was extended to face detection.
+
+One of the first databases to offer a baseline for comparing different algorithms was called [The Facial Recognition Technology (FERET) Database](http://www.itl.nist.gov/iad/humanid/feret/feret_master.html). It was developed from 1993-1997 and is still in use today. 
+
+> The goal of the FERET program was to develop automatic face recognition capabilities that could be employed to assist security, intelligence, and law enforcement personnel in the performance of their duties. ... Total funding for the program was in excess of $6.5 million. ([NIST](http://www.nist.gov/itl/iad/ig/feret.cfm))
+
+Face recognition became especially controversial in 2001:
+
+> The technology first captured the public’s attention from the media reaction to a trial implementation at the January 2001 Super Bowl, which captured surveillance images and compared them to a database of digital mugshots. ([US Government Subcommittee on Biometrics](www.biometrics.gov/Documents/facerec.pdf))
+
+Wired has a [good article](http://www.wired.com/politics/law/news/2001/02/41571) with some thoughts on whether it was constitutional, and relating some of the fears at the time.
+
+> "We do not believe that the public understands or accepts that they will be subjected to a computerized police lineup as a condition of admission." (American Civil Liberties Union)
+
+One of the developers of the system downplayed the privacy issues:
+
+> It's not automatically adding people to the database. It's simply matching faces in field-of-view against known criminals, or in the case of access control, employees who have access. So no one's privacy is at stake, except for the privacy of criminals and intruders. ([Frances Zelazney](http://articles.cnn.com/2001-07-17/tech/face.time.idg_1_facial-recognition-biometrics-market-physical-access-control/2?_s=PM:TECH))
+
+A more complete technical overview of the system used at the Super Bowl is available from [Security Solutions](http://securitysolutions.com/mag/security_looking_faces_super/). Due to complaints and false positives, the system was not used in 2002. Instead, the Super Bowl was designated a [National Special Security Event](https://en.wikipedia.org/wiki/National_Security_Special_Event) , for which the Secret Service provides security, frequently employing snipers and other unusual force.
+
+The city of Tampa, where the 2001 Super Bowl was held, [spent $8 million in federal grants](http://www.tampabay.com/news/publicsafety/crime/article1019492.ece) to improve the system and now has officers regularly using it at traffic stops. While there were no arrests at the Super Bowl, the system has since aided in more than 500 arrests. In late 2001 the ACLU released an amazing anti-surveillance opinion piece called [Your Face Is Not a Bar Code: Arguments Against Automatic Face Recognition in Public Places](http://polaris.gseis.ucla.edu/pagre/bar-code.html), but in 2008, they changed their opinion:
+
+> If it has a high success rate, then maybe it is an effective tool. (Bruce Howie, chair of the legal panel for the Pinellas chapter of the American Civil Liberties Union)
+
+Since 2006, using the right kind of data, some algorithms have been able to [uniquely identify identical twins](http://forensicpsych.umwblogs.org/research/criminal-justice/face-recognition-software/).
+
+Today, the combination of face detection with publicly available social network information can [correctly predict your Facebook profile and the first five digits of your SSN](http://www.heinz.cmu.edu/~acquisti/face-recognition-study-FAQ/#Q1.4) for a third of the public, in under three seconds:
+
+> Our study is less about face recognition and more about privacy concerns raised by the convergence of various technologies. There is no obvious answer and solution to the privacy concerns raised by widely available face recognition and identified (or identifiable) facial images. Google's Eric Schmidt observed that, in the future, young individuals may be entitled to change their names to disown youthful improprieties. It is much harder, however, to change someone's face.
+
+Reading [more of this research](https://www.blackhat.com/docs/webcast/acquisti-face-BH-Webinar-2012-out.pdf) there's a Catch-22: the reason they can do this kind of matching is because there's a ton of data online, but in the future it will take more time to match people because there will be too much data online. As an aside, it's worth noting that that this research is partially funded by the U.S. Army Research Office. 
+
+## Science of the Face
+
+In the early 1960s, Paul Ekman set out to discover whether facial expressions for communicating emotions are universal or cultural. He travelled the world with photographs of distinct faces, even traveling to remote locations, and found that they were interpreted consistently.
+
+In the late 1960s, he continued his research with Wallace Friesen, and they spent a huge amount of time making faces at each other, unpacking the different muscles and labeling their combinations. This system is called the Facial Action Coding System (FACS). They discovered an interesting side effect:
+
+> "What we discovered is that that expression alone is sufficient to create marked changes in the autonomic nervous system. When this first occurred, we were stunned. We weren't expecting this at all. And it happened to both of us. We felt terrible . What we were generating was sadness, anguish. And when I lower my brows, which is four, and raise the upper eyelid, which is five, and narrow the eyelids, which is seven, and press the lips together, which is twenty-four, I' m generating anger. My heartbeat will go up ten to twelve beats. My hands will get hot. As I do it, I can't disconnect from the system. It's very unpleasant, very unpleasant." (Paul Ekman in[The Naked Face](http://www.gladwell.com/2002/2002_08_05_a_face.htm))
+
+Some of the expressions described by FACS occur for very short bursts of time like 1/15th or 1/25th of a second. These are called[microexpressions](https://en.wikipedia.org/wiki/Microexpression). There are apocryphal stories, and some scientific studies, about "[truth wizards](https://en.wikipedia.org/wiki/Wizards_Project)"; a 1 in 1000 trait that allows people to identify these microexpressions and make insightful judgements about whether someone is lying.
+
+Ken Perlin has a [great example](http://mrl.nyu.edu/~perlin/facedemo/) of a randomized FACS system. I've done some experiments with [randomized, unshaded FACS systems](http://www.openprocessing.org/visuals/?visualID=2062) and using [FFT bins to determine the action unit weights](http://www.openprocessing.org/visuals/?visualID=2067).
+
+If an expression changes very slowly, we have difficulty keeping track of the change. This is called [change blindness to gradual face changes](http://srsc.ulb.ac.be/axcwww/papers/pdf/06-PB.pdf).
+
+Daito Manabe is obsessed with the idea of expression transfer, and has spent a lot of time sensing and actuating expressions. He is best know for his work [Electric Stimulus to Face -test3](https://www.youtube.com/watch?v=YxdlYFCp5Ic). Consider expression transfer in the context of our natural [empathic response to pain](http://www.livescience.com/1628-study-people-literally-feel-pain.html).
+
+## Averaging, Normalization, and Comparison of Faces
+
+Though artists like [Jason Salavon](http://salavon.com/work/Class/grid/4/) have made entire careers out of averaging images, there is still plenty to explore. [The face of tomorrow](http://www.faceoftomorrow.com/) approaches face averaging with international perspective. Luke DuBois normalizes multiple faces over time: with [Britney](https://www.youtube.com/watch?v=6QbN8bn3Vno) he only uses images of the pop icon, in [Play](https://www.youtube.com/watch?v=VzFA11pQIIo) only the faces of Playboy centerfold models, and in [A more perfect union](https://www.youtube.com/watch?v=FWq4lk9JYBM&t=1m15s) he uses online dating profiles. All of Luke's faces are manually aligned using custom software where he defines the eye positions. Picasa's [Face movies](https://www.youtube.com/watch?v=fLQtssJDMMc) create a similar effect automatically.
+
+If you have just two eye positions, you can normalize or do a basic average of multiple faces. If you have an entire mesh you can explore more advanced topics like [face substitution](http://vimeo.com/29348533), [face morphing, and caricatures](http://gmeyer3.projects.cs.illinois.edu/cs498dwh/proj4/).
+
+And keep in mind, you don't have to warp peoples faces using a computer. You can also [ask them to pose](http://face2faceproject.com/).
+
+## Smiling
+
+[The Machine Perception Toolbox (MPT)](http://mplab.ucsd.edu/grants/project1/free-software/mptwebsite/introduction.html) is a computer vision toolkit from UCSD. One of the unofficial releases supported smile detection, but there was no documentation. Theo Watson studied the structure of MPT and got an example compiling, eventually creating two wrappers (ofxSmile and ofxBlink) that used the undocumented features. From this wrapper came [Autosmiley](http://fffff.at/auto-smiley/), then I collaborated with Theo on [Happy Things](http://kylemcdonald.net/happythings/?mode=each).
+
+Smiling is an interesting gesture, because it's one of the few facial expressions that might be considered truly "universal". Computationally distinguishing a [genuine smile](https://en.wikipedia.org/wiki/Duchenne_smile) from a fake one is not trivial.
+
+## Haar Detection
+
+## Active Appearance Models
+
+[FaceTracker](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html), [aamlib](https://code.google.com/p/aamlib-opencv/) and [Stasm](http://www.milbo.users.sonic.net/stasm/index.html) .
+
+Both Haar detection and AAM can be "fooled" by non-faces in similar ways to humans. Greg Borenstein has a good study of AAM [pareidolia](http://urbanhonking.com/ideasfordozens/2012/01/14/machine-pareidolia-hello-little-fella-meets-facetracker/). And there is a wonderful project called [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) that uses Haar cascades to search through noise for faces.
+
+# Assignment
+
+First, decide whether to work with [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads), [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker) directly (if you want to work with ofxFaceTracker, you need to contact Jason Saragih immediately for the FaceTracker source). Then pick one or more of the following:
+
+* Create a system that amplifies facial gestures. What gesture do you think is most interesting, or most ignored?
+* Create an [inverse surveillance](https://en.wikipedia.org/wiki/Sousveillance#Inverse_surveillance) or [personal surveillance](https://en.wikipedia.org/wiki/Sousveillance#Personal_sousveillance) system.
+* Use facial information to create a single image or video that represents a group of people. It can't be an average face or a Picasa-style "face movie".
+* Create a "mirror" that gives people a novel understanding of their own face, or challenges their sense of identity. You may create this in an installation format, or for your own personal reflection.
+
+Second, you should find your favorite example of a face-based media art piece (interactive or not) and add it to the list on [the wiki](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Faces-in-Media-Art).
+
+## Reading
+
+[Computer Vision for Artists and Designers: Pedagogic Tools and Techniques for Novice Programmers](http://www.flong.com/texts/essays/essay_cvad/) is a slightly dated but excellent essay from Golan Levin. It's a quick read, and to understand face tracking in context you need to understand computer vision.
