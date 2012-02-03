@@ -14,9 +14,11 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [Autosmiley](http://fffff.at/auto-smiley/) (2010) by Theo Watson
 
-[Happy Things](http://kylemcdonald.net/happythings/?mode=each) (2011) by Kyle McDonald and Theo Watson
+# Installation
 
-[Face Substitution](http://vimeo.com/29348533) (2011) by Arturo Castro and Kyle McDonald
+[Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) (2008) by Alan Dunning and Paul Woodrow
+
+[Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
 
 ## Still
 
