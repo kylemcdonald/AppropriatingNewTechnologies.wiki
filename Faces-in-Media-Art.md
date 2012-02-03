@@ -1,6 +1,6 @@
 The scope of these links is approximately bound to works that deal with recognition, detection, and tracking.
 
-## Video
+# Video
 
 [Cheese](http://www.christian-moeller.com/display.php?project_id=36) (2003) by Christian Möller
 
@@ -8,7 +8,7 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [Electric Stimulus to Face ‪-test3‬](https://www.youtube.com/watch?v=YxdlYFCp5Ic) (2008) by Daito Manabe
 
-## Interactive
+# Interactive
 
 [re:face](http://www.flong.com/projects/reface/) (2007) by Tmema (Golan Levin & Zachary Lieberman)
 
@@ -20,6 +20,6 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
 
-## Still
+# Still
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
