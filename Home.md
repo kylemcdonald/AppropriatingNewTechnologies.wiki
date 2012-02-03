@@ -1,6 +1,4 @@
-Each week there will be a link to the class notes, and that week's assignment.
-
-Listed beneath each week are any student-contributed pages.
+This wiki contains the class notes and assignment from each class, along with a collection of student-contributed pages. For the syllabus, see the [readme on the repository](https://github.com/kylemcdonald/AppropriatingNewTechnologies).
 
 To create a new page, just edit this one, create a link with the name of the page you want to create, then save this page and click on the link.
 
