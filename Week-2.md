@@ -99,9 +99,26 @@ You repeat this process for all the different features (there are thousands of t
 
 ## Active Appearance Models
 
-[FaceTracker](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html), [aamlib](https://code.google.com/p/aamlib-opencv/) and [Stasm](http://www.milbo.users.sonic.net/stasm/index.html) .
+Haar detection will only tell you if and where a face is present, and how large it is. It doesn't know anything about orientation, the outline, or the expression.
 
-Both Haar detection and AAM can be "fooled" by non-faces in similar ways to humans. Greg Borenstein has a good study of AAM [pareidolia](http://urbanhonking.com/ideasfordozens/2012/01/14/machine-pareidolia-hello-little-fella-meets-facetracker/). And there is a wonderful project called [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) that uses Haar cascades to search through noise for faces.
+[Active Shape Models](https://en.wikipedia.org/wiki/Active_shape_model) (ASM) are an advanced detection technique that tries to fit a shape to an object. It uses external information (like Haar detection) to make an initial guess, and then iteratively refines the guess. The iterative process involves two steps:
+
+1. A "[procrustes alignment](https://en.wikipedia.org/wiki/Procrustes_analysis)" step where each point is moved slightly to a better location in image space. This might be based on looking for strong edges or other features.
+2. A model adjustment step, where the new positions of all the points are used to make a better guess about the global properties of the shape like scale, position, and orientation.
+
+ASM is extended by [Active Appearance Models](https://en.wikipedia.org/wiki/Active_appearance_model) (AAM), which uses all the features of ASM but also takes into account the texture within the shape (the "appearance"). During the iterative refinement step, AAM will check the current texture against the trained texture, and use that to refine its guess.
+
+With ASM and AAM, it is possible to recover not just the position and scale of a face, but the entire pose and expression.
+
+The original ASM implementation was written in 1995 for [Matlab](http://www.mathworks.com/matlabcentral/fileexchange/26706-active-shape-model-asm-and-active-appearance-model-aam), and AAM was [introduced by the same authors in 1998](http://www.cs.cmu.edu/~efros/courses/AP06/Papers/cootes-eccv-98.pdf).  The authors have also posted [explanations of the techniques](http://www.isbe.man.ac.uk/~bim//Models/index.html) as well as [software](http://www.isbe.man.ac.uk/~bim/software/am_tools_doc/index.html) for "research/non-commercial" use.
+
+A number of different ASM and AAM implementations exist. Two significant open source contributions are [aamlib](https://code.google.com/p/aamlib-opencv/) (poor accuracy) and [Stasm](http://www.milbo.users.sonic.net/stasm/index.html) (not quite realtime). A leading commercial implementation is [FaceAPI](http://www.seeingmachines.com/product/faceapi/), which recently started offering a free non-commercial version, presumably to compete with the other available open source software.
+
+But in my opinion, the current defacto standard in the arts for advanced face tracking is Jason Saragih's [FaceTracker](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html) library, which is a beautiful implementation of ASM using OpenCV 2.0. The best reference for understanding how it works in detail is his most recent article on face tracking, [Deformable Model Fitting by Regularized Landmark Mean-Shift](http://www.springerlink.com/content/n6vn3r6178181260/). Jason wrote FaceTracker to fill a gap in available ASM implementations:
+
+> ...those directly working on face alignment and tracking often find implementing an algorithm from published work to be a daunting task, not least because baseline code against which performance claims can be assessed does not exist. As such, the goal of FaceTracker is to provide source code and pre-trained models that can be used out-of-the-box... ([Jason Saragih](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html))
+
+Both Haar detection and AAM can be "fooled" by non-faces in similar ways to humans. Greg Borenstein has a good study of FaceTracker-based [pareidolia](http://urbanhonking.com/ideasfordozens/2012/01/14/machine-pareidolia-hello-little-fella-meets-facetracker/), while [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) explores the concept with Haar cascades searching through noise for faces.
 
 # Assignment
 
