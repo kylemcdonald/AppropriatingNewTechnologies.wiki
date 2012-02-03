@@ -142,3 +142,5 @@ Second, you should find your favorite example of a face-based media art piece (i
 ## Reading
 
 [Computer Vision for Artists and Designers: Pedagogic Tools and Techniques for Novice Programmers](http://www.flong.com/texts/essays/essay_cvad/) is a slightly dated but excellent essay from Golan Levin. It's a quick read, and to understand face tracking in context you need to understand computer vision.
+
+Pages Section 14.1 up to and including 14.2 (approximately 28 pages) of Szeliski's "[Computer Vision: Algorithms and Applications](http://szeliski.org/Book/)". This is a brief summary of the things we discussed in class. It's incredibly dense and scientific/mathematical. Don't worry about understanding everything, just get a feeling for how scientists talk about these topics.
