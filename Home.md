@@ -10,4 +10,4 @@
 
 ## Week 2
 
-* [[Faces in Interactive Art]]
+* [[Faces in Media Art]]
