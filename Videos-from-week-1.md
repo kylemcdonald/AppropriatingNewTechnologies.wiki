@@ -7,6 +7,6 @@ Place a link to your video from the week 1 assignment here.
 * Jack: [anonimity](http://vimeo.com/36133555)
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
 * Gabriella : [party (sound and more fun coming later)](http://vimeo.com/36141449)
-* Luisa: [chat roulette inception](http://www.luisaph.com/b/?p=1295)
+* Luisa: [chat roulette inception](http://vimeo.com/36125746)
 * Deqing: [chat roulette mask trick](http://youtu.be/1t8B2uQAuv4)
 * Stepan: [face opener](http://www.youtube.com/watch?v=hcb2YGBbaGA)
