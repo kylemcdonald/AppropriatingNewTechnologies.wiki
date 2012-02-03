@@ -130,7 +130,14 @@ Once we understand Haar detection and FaceTracker, we can look at FaceSubstituti
 
 # Assignment
 
-First, decide whether to work with [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads), [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker) directly (if you want to work with ofxFaceTracker, you need to contact Jason Saragih immediately for the FaceTracker source). Then pick one or more of the following:
+First, pick your technique. From least to most difficult:
+
+* ofxCvHaarFinder
+* [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads)
+* [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker): if you want to work with ofxFaceTracker, you need to contact Jason Saragih immediately for the FaceTracker source
+* Eigen faces. No wrapper is currently available for openFrameworks.
+
+Then pick one or more of the following:
 
 * Create a system that amplifies facial gestures. What gesture do you think is most interesting, or most ignored?
 * Create an [inverse surveillance](https://en.wikipedia.org/wiki/Sousveillance#Inverse_surveillance) or [personal surveillance](https://en.wikipedia.org/wiki/Sousveillance#Personal_sousveillance) system.
