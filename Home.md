@@ -1,6 +1,4 @@
-Welcome to the AppropriatingNewTechnologies wiki!
-
-## First Week
+## Week 1
 
 * [[First Day Chat]]
 
@@ -9,3 +7,7 @@ Welcome to the AppropriatingNewTechnologies wiki!
 * [[XSS (Cross Side Scripting)]]
 
 * [[Videos from Week 1]]
+
+## Week 2
+
+* [[Faces in Interactive Art]]
