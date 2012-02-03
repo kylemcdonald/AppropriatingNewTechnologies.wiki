@@ -1,3 +1,5 @@
+Welcome to the class wiki.
+
 ## Week 1
 
 * [[First Day Chat]]
