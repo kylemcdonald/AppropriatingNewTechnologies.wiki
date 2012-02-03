@@ -8,3 +8,4 @@ Place a link to your video from the week 1 assignment here.
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
 * Gabriella : [party (sound and more fun coming later)](http://vimeo.com/36141449)
 * Luisa: [chat roulette inception](http://vimeo.com/36125746)
+* Deqing: [chat roulette mask trick](http://youtu.be/1t8B2uQAuv4)
