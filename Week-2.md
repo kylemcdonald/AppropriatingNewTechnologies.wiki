@@ -1,6 +1,6 @@
 This week we're going to talk about faces.
 
-# Class
+# Class Notes
 
 ## Introduction
 
@@ -87,7 +87,7 @@ Smiling is an interesting gesture, because it's one of the few facial expression
 
 ## Haar Detection (or Viola-Jones Detection)
 
-Haar object detection is the defacto standard for realtime face detection. The technique was developed in 2001 by Paul Viola and Michael Jones, so it is most properly called "[Viola-Jones Detection](https://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework)", but because it uses "Haar-like features" it is often just called "Haar detection". Indeed, the OpenCV implementation is named `cvHaarDetectObjects()` or `CascadeClassifier::detectMultiScale()`. Haar detection is relevant because it takes advantage of two techniques. One is called [integral images](https://en.wikipedia.org/wiki/Integral_image), which speed up the feature evaluation. The other is called [AdaBoost](https://en.wikipedia.org/wiki/Adaboost), which reduces the number of features that need to be tested.
+Haar object detection is the de facto standard for realtime face detection. The technique was developed in 2001 by Paul Viola and Michael Jones, so it is most properly called "[Viola-Jones Detection](https://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework)", but because it uses "Haar-like features" it is often just called "Haar detection". Indeed, the OpenCV implementation is named `cvHaarDetectObjects()` or `CascadeClassifier::detectMultiScale()`. Haar detection is relevant because it takes advantage of two techniques. One is called [integral images](https://en.wikipedia.org/wiki/Integral_image), which speed up the feature evaluation. The other is called [AdaBoost](https://en.wikipedia.org/wiki/Adaboost), which reduces the number of features that need to be tested.
 
 One of the best demonstrations of how Haar detection works comes from a former ITP student, Adam Harvey: [OpenCV Face Detection: Visualized](http://vimeo.com/12774628). The video demonstrates how a decision tree containing thresholded classifiers can be evaluated at different scales on an image to detect an object.
 
@@ -114,11 +114,19 @@ The original ASM implementation was written in 1995 for [Matlab](http://www.math
 
 A number of different ASM and AAM implementations exist. Two significant open source contributions are [aamlib](https://code.google.com/p/aamlib-opencv/) (poor accuracy) and [Stasm](http://www.milbo.users.sonic.net/stasm/index.html) (not quite realtime). A leading commercial implementation is [FaceAPI](http://www.seeingmachines.com/product/faceapi/), which recently started offering a free non-commercial version, presumably to compete with the other available open source software.
 
-But in my opinion, the current defacto standard in the arts for advanced face tracking is Jason Saragih's [FaceTracker](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html) library, which is a beautiful implementation of ASM using OpenCV 2.0. The best reference for understanding how it works in detail is his most recent article on face tracking, [Deformable Model Fitting by Regularized Landmark Mean-Shift](http://www.springerlink.com/content/n6vn3r6178181260/). Jason wrote FaceTracker to fill a gap in available ASM implementations:
+But in my opinion, the current de facto standard in the arts for advanced face tracking is Jason Saragih's [FaceTracker](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html) library, which is a beautiful implementation of ASM using OpenCV 2.0, trained on the CMU [MultiPIE](http://www.multipie.org/) database. The best reference for understanding how it works in detail is his most recent article on face tracking, [Deformable Model Fitting by Regularized Landmark Mean-Shift](http://www.springerlink.com/content/n6vn3r6178181260/). Jason wrote FaceTracker to fill a gap in available ASM implementations:
 
 > ...those directly working on face alignment and tracking often find implementing an algorithm from published work to be a daunting task, not least because baseline code against which performance claims can be assessed does not exist. As such, the goal of FaceTracker is to provide source code and pre-trained models that can be used out-of-the-box... ([Jason Saragih](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html))
 
 Both Haar detection and AAM can be "fooled" by non-faces in similar ways to humans. Greg Borenstein has a good study of FaceTracker-based [pareidolia](http://urbanhonking.com/ideasfordozens/2012/01/14/machine-pareidolia-hello-little-fella-meets-facetracker/), while [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) explores the concept with Haar cascades searching through noise for faces.
+
+# Reading Code Together
+
+The best place to get started with face detection is the `opencvHaarFinderExample` that ships with openFrameworks. We'll take a quick look at this and talk about how it's set up.
+
+FaceTracker is released with a command-line tool, as is commonly done with research-grade computer vision apps. We'll look at this and spend some time talking about how it turned into ofxFaceTracker.
+
+Once we understand Haar detection and FaceTracker, we can look at FaceSubstitution and image cloning.
 
 # Assignment
 
