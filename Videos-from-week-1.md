@@ -6,3 +6,4 @@ Place a link to your video from the week 1 assignment here.
 * Steve: [git-blame(1)](http://sklise.s3.amazonaws.com/itp/appnewtech/gitblame.mov)
 * Jack: [anonimity](http://vimeo.com/36133555)
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
+* Gabriella : [party (sound and more fun coming later)](http://vimeo.com/36141449)
