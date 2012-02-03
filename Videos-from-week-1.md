@@ -7,3 +7,4 @@ Place a link to your video from the week 1 assignment here.
 * Jack: [anonimity](http://vimeo.com/36133555)
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
 * Gabriella : [party (sound and more fun coming later)](http://vimeo.com/36141449)
+* Luisa: [chat roulette inception](http://vimeo.com/36125746)
