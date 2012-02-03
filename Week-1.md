@@ -1,19 +1,6 @@
-# Agenda
+This week I'm going to try to explain what this class is about, and throw out a ton of inspirational examples and things to think about.
 
-1. Introductions
-2. Class overview
-3. Assignment preparation: GitHub, code archaeology, distributed creativity
-
-# Assignment
-
-1. Register for the [openFrameworks forum](http://forum.openframeworks.cc/), and look around to see what people are working on (try [unread posts](http://forum.openframeworks.cc/index.php?action=unread)).
-2. If you haven't already, download [openFrameworks](http://www.openframeworks.cc/).
-3. Register for [GitHub](https://github.com/). Fork [this repository](https://github.com/kylemcdonald/AppropriatingNewTechnologies) and clone your fork into`openFrameworks/apps/AppropriatingNewTechnologies/`. If you get stuck, GitHub has an excellent [Help](http://help.github.com/) section.
-4. Using [CamTwist](http://camtwiststudio.com/download/) and openFrameworks, recreate the idea behind [FaceFlip](http://vimeo.com/10191761) (i.e., capturing a live video stream and sending it back augmented). Zach posted [some code](http://forum.openframeworks.cc/index.php/topic,2946.0.html) to help get you started. You will need to port it to the most recent version of openFrameworks. You are encouraged to collaborate on this portion with other students, merging code from each others' forks. You are not, however, allowed to share files outside of GitHub. If you are using someone else's code, I need to see from the network graph.
-5. Augment the video in any way that you think is interesting. Record a video of you testing it on ChatRoulette or elsewhere, and post the video. For this part, you can work by yourself or in a group of exactly two people.
-6. After completing the assignment, post a link to your video on the wiki. And the chat logs will also go on the wiki.
-
-# Links
+# Class
 
 ## 3d
 
@@ -88,3 +75,12 @@ Some of the best artistic appropriation comes from the field of bioart, for whic
 [BusTime](http://bustime.mta.info/) from the MTA tells us where a bunch of buses are in NYC.
 
 [Siri](https://github.com/applidium/Cracking-Siri#readme) has been reverse engineered, which means you can use Siri on any device. You can also ask questions and get responses in an automated way.
+
+# Assignment
+
+1. Register for the [openFrameworks forum](http://forum.openframeworks.cc/), and look around to see what people are working on (try [unread posts](http://forum.openframeworks.cc/index.php?action=unread)).
+2. If you haven't already, download [openFrameworks](http://www.openframeworks.cc/).
+3. Register for [GitHub](https://github.com/). Fork [this repository](https://github.com/kylemcdonald/AppropriatingNewTechnologies) and clone your fork into`openFrameworks/apps/AppropriatingNewTechnologies/`. If you get stuck, GitHub has an excellent [Help](http://help.github.com/) section.
+4. Using [CamTwist](http://camtwiststudio.com/download/) and openFrameworks, recreate the idea behind [FaceFlip](http://vimeo.com/10191761) (i.e., capturing a live video stream and sending it back augmented). Zach posted [some code](http://forum.openframeworks.cc/index.php/topic,2946.0.html) to help get you started. You will need to port it to the most recent version of openFrameworks. You are encouraged to collaborate on this portion with other students, merging code from each others' forks. You are not, however, allowed to share files outside of GitHub. If you are using someone else's code, I need to see from the network graph.
+5. Augment the video in any way that you think is interesting. Record a video of you testing it on ChatRoulette or elsewhere, and post the video. For this part, you can work by yourself or in a group of exactly two people.
+6. After completing the assignment, post a link to your video on the wiki. And the chat logs will also go on the wiki.
