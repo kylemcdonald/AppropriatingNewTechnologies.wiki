@@ -133,9 +133,9 @@ Once we understand Haar detection and FaceTracker, we can look at FaceSubstituti
 First, pick your technique. From least to most difficult:
 
 * ofxCvHaarFinder
-* [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads)
-* [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker): if you want to work with ofxFaceTracker, you need to contact Jason Saragih immediately for the FaceTracker source
-* Eigen faces. No wrapper is currently available for openFrameworks.
+* [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads) and the [FaceOSC-Receiver](https://github.com/danomatika/FaceOSC-Templates/tree/master/openframeworks/FaceOSCReceiver) from Dan Wilcox.
+* [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker): if you want to work with ofxFaceTracker, you need to contact Jason Saragih immediately for the FaceTracker source, and download [ofxCv](https://github.com/kylemcdonald/ofxCv) as well.
+* [Eigenfaces](https://en.wikipedia.org/wiki/Eigenfaces) have been used since the 80s, but are still important for recognition. No wrapper is currently available for openFrameworks, but there is a lot of example code available for [OpenCv](http://opencv.willowgarage.com/wiki/FaceRecognition).
 
 Then pick one or more of the following:
 
