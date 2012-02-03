@@ -10,3 +10,4 @@ Place a link to your video from the week 1 assignment here.
 * Luisa: [chat roulette inception](http://vimeo.com/36125746)
 * Deqing: [chat roulette mask trick](http://youtu.be/1t8B2uQAuv4)
 * Stepan: [face opener](http://www.youtube.com/watch?v=hcb2YGBbaGA)
+*Ivana :[http://www.youtube.com/watch?v=iBk-L3fkwrk&feature=youtu.be)
