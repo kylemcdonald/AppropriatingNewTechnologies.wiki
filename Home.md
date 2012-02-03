@@ -4,7 +4,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 # [[Week 1]]
 
-* [[First Day Chat]]
+* [[Week 1 Chat]]
 
 * [[Glue]]
 
