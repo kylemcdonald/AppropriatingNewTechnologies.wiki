@@ -14,6 +14,8 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [Autosmiley](http://fffff.at/auto-smiley/) (2010) by Theo Watson
 
+[TinyFace](http://http://tinyfaceapp.com/) (2011) by JackAdam
+
 # Installation
 
 [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) (2008) by Alan Dunning and Paul Woodrow
