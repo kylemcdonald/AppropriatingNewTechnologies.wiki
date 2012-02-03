@@ -3,3 +3,4 @@ Place a link to your video from the week 1 assignment here.
 * yin:  [new face](http://vimeo.com/36119389)
 * Robbie: [Mask](http://vimeo.com/36120766)
 * Steve: [git-blame(1)](http://sklise.s3.amazonaws.com/itp/appnewtech/gitblame.mov)
+* Jack: [anonimity](http://vimeo.com/36133555)
