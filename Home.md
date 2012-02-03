@@ -1,4 +1,4 @@
-# Week 1
+## Week 1
 
 * [[First Day Chat]]
 
@@ -8,6 +8,6 @@
 
 * [[Videos from Week 1]]
 
-# Week 2
+## Week 2
 
 * [[Faces in Media Art]]
