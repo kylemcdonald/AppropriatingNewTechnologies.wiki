@@ -2,7 +2,7 @@ The scope of these links is approximately bound to works that deal with recognit
 
 # Video
 
-[iMirror](https://vimeo.com/13156714) (2010) by Gareth Griffiths
+Where the presentation of the video is less important.
 
 [Cheese](http://www.christian-moeller.com/display.php?project_id=36) (2003) by Christian Möller
 
@@ -10,7 +10,19 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [Electric Stimulus to Face ‪-test3‬](https://www.youtube.com/watch?v=YxdlYFCp5Ic) (2008) by Daito Manabe
 
+# Installation
+
+Where the presentation of the work is more important.
+
+[Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) (2008) by Alan Dunning and Paul Woodrow
+
+[Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
+
 # Interactive
+
+Where the work only exists when someone plays with it.
+
+[iMirror](https://vimeo.com/13156714) (2010) by Gareth Griffiths
 
 [re:face](http://www.flong.com/projects/reface/) (2007) by Tmema (Golan Levin & Zachary Lieberman)
 
@@ -18,12 +30,8 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [Tiny Face](http://tinyfaceapp.com/) (2011) by JackAdam
 
-# Installation
-
-[Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) (2008) by Alan Dunning and Paul Woodrow
-
-[Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
-
 # Still
+
+Where the work does not have a significant temporal component.
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
