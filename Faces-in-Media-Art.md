@@ -22,13 +22,19 @@ _Where the presentation of the work is more important._
 
 _Where the work only exists when someone plays with it._
 
-[iMirror](https://vimeo.com/13156714) (2010) by Gareth Griffiths
-
 [re:face](http://www.flong.com/projects/reface/) (2007) by Tmema (Golan Levin & Zachary Lieberman)
+
+[Physiognomic Scrutinizer](http://www.marnixdenijs.nl/physiognomic_scrutinizer.htm) (2008) by Marnix de Nijs
 
 [Autosmiley](http://fffff.at/auto-smiley/) (2010) by Theo Watson
 
-[Tiny Face](http://tinyfaceapp.com/) (2011) by JackAdam
+[iMirror](https://vimeo.com/13156714) (2010) by Gareth Griffiths
+
+[Tiny Face](http://tinyfaceapp.com/) (2011) by Jack Adam
+
+[Miroir](http://vimeo.com/20891308) (2011) by Karleen Groupierre
+
+[All the Universe is Full of the Lives of Perfect Creatures](http://vimeo.com/35262930) by Karolina Sobecka
 
 # Still
 
