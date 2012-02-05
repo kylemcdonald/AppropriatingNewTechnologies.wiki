@@ -2,7 +2,7 @@ The scope of these links is approximately bound to works that deal with recognit
 
 # Video
 
-Where the presentation of the video is less important.
+_Where the presentation of the video is less important._
 
 [Cheese](http://www.christian-moeller.com/display.php?project_id=36) (2003) by Christian Möller
 
@@ -12,7 +12,7 @@ Where the presentation of the video is less important.
 
 # Installation
 
-Where the presentation of the work is more important.
+_Where the presentation of the work is more important._
 
 [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) (2008) by Alan Dunning and Paul Woodrow
 
@@ -20,7 +20,7 @@ Where the presentation of the work is more important.
 
 # Interactive
 
-Where the work only exists when someone plays with it.
+_Where the work only exists when someone plays with it._
 
 [iMirror](https://vimeo.com/13156714) (2010) by Gareth Griffiths
 
@@ -32,6 +32,6 @@ Where the work only exists when someone plays with it.
 
 # Still
 
-Where the work does not have a significant temporal component.
+_Where the work does not have a significant temporal component._
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
