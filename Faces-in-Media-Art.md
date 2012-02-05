@@ -30,6 +30,8 @@ _Where the work only exists when someone plays with it._
 
 [iMirror](https://vimeo.com/13156714) (2010) by Gareth Griffiths
 
+[The Year's Midnight](http://lozano-hemmer.com/the_years_midnight.php) (2010) by Rafael Lozano-Hemmer
+
 [Tiny Face](http://tinyfaceapp.com/) (2011) by Jack Adam
 
 [Miroir](http://vimeo.com/20891308) (2011) by Karleen Groupierre
