@@ -17,3 +17,5 @@ To create a new page, just edit this one, create a link with the name of the pag
 * [[Faces in Media Art]]
 
 * [[Week 2 Chat]]
+
+* [[Week 2 Assignment Documentation]]
