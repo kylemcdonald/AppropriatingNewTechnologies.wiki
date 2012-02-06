@@ -10,7 +10,7 @@ Place a link to your video from the week 1 assignment here.
 * Deqing: [chat roulette mask trick](http://youtu.be/1t8B2uQAuv4)
 * Genevieve: [head spin] (http://www.youtube.com/watch?v=gFWX_bWv2lI)
 
-# Not Enrolled
+# Auditing
 
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
 * Luisa: [chat roulette inception](http://vimeo.com/36125746)
