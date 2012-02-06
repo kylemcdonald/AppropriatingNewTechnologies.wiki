@@ -14,5 +14,5 @@ Place a link to your video from the week 1 assignment here.
 
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
 * Luisa: [chat roulette inception](http://vimeo.com/36125746)
-* Stepan: [face opener](http://www.youtube.com/watch?v=hcb2YGBbaGA)
+* Stepan: [face opener](http://www.youtube.com/watch?v=YFGShNn9tH8)
 * Ivana :[creepy face](http://www.youtube.com/watch?v=iBk-L3fkwrk&feature=youtu.be)
