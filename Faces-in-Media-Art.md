@@ -1,4 +1,4 @@
-The scope of these links is approximately bound to works that deal with recognition, detection, and tracking.
+The scope of these links is approximately bound to works that deal with recognition, detection, and tracking, but may extend into works that involve computationally remixed portraiture.
 
 # Video
 
@@ -9,6 +9,8 @@ _Where the presentation of the video is less important._
 [A more perfect union](https://www.youtube.com/watch?v=FWq4lk9JYBM&t=1m15s) (2011) by Luke DuBois
 
 [Electric Stimulus to Face ‪-test3‬](https://www.youtube.com/watch?v=YxdlYFCp5Ic) (2008) by Daito Manabe
+
+[Amalgamation](https://vimeo.com/32351411) (2011) by Micaël Reynaud and Michael Jang
 
 # Installation
 
