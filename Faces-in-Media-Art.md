@@ -18,6 +18,8 @@ _Where the presentation of the video is less important._
 
 [Something](http://www.youtube.com/watch?v=dZfmPREbTd8) by Cyriak, tricky compositing
 
+[L'homme 100 têtes](http://vimeo.com/2107116) by JUL & MAT, 100 and one faces
+
 # Installation
 
 _Where the presentation of the work is more important._
