@@ -139,14 +139,20 @@ First, pick your technique. From least to most difficult:
 * [ofxFaceTracker](https://github.com/kylemcdonald/ofxFaceTracker): if you want to work with ofxFaceTracker, you need to contact Jason Saragih immediately for the FaceTracker source, and download [ofxCv](https://github.com/kylemcdonald/ofxCv) as well.
 * [Eigenfaces](https://en.wikipedia.org/wiki/Eigenfaces) have been used since the 80s, but are still important for recognition. No wrapper is currently available for openFrameworks, but there is a lot of example code available for [OpenCv](http://opencv.willowgarage.com/wiki/FaceRecognition).
 
-Then pick one or more of the following:
+Second pick one or more of the following:
 
 * Create a system that amplifies facial gestures. What gesture do you think is most interesting, or most ignored?
 * Create an [inverse surveillance](https://en.wikipedia.org/wiki/Sousveillance#Inverse_surveillance) or [personal surveillance](https://en.wikipedia.org/wiki/Sousveillance#Personal_sousveillance) system.
 * Use facial information to create a single image or video that represents a group of people. It can't be an average face or a Picasa-style "face movie".
 * Create a "mirror" that gives people a novel understanding of their own face, or challenges their sense of identity. You may create this in an installation format, or for your own personal reflection.
 
-Second, you should find your favorite example of a face-based media art piece (interactive or not) and add it to the list on [the wiki](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Faces-in-Media-Art).
+Third:
+
+* Post the source code for your project in your branch on GitHub.
+* Post a documentation (description, video, image, etc.) wherever you like.
+* Post a link to the source and documentation under [[Week-2-assignment-documentation]]
+
+Finally, you should find your favorite example of a face-based media art piece (interactive or not) and add it to the list on [the wiki](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Faces-in-Media-Art).
 
 ## Reading
 
