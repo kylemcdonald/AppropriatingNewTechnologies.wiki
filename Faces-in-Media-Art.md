@@ -12,6 +12,8 @@ _Where the presentation of the video is less important._
 
 [Amalgamation](https://vimeo.com/32351411) (2011) by Micaël Reynaud and Michael Jang
 
+[Time Clock Piece] (http://www.videobash.com/video_show/tehching-hsieh-one-year-performance-1980-1981-55683) Tehching (Sam) Hsieh
+
 # Installation
 
 _Where the presentation of the work is more important._
