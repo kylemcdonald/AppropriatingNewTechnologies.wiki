@@ -8,7 +8,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 * [[Glue]]
 
-* [[XSS (Cross Side Scripting)]]
+* [[XSS (Cross Site Scripting)]]
 
 * [[Videos from Week 1]]
 
