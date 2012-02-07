@@ -14,6 +14,10 @@ _Where the presentation of the video is less important._
 
 [Time Clock Piece] (http://www.videobash.com/video_show/tehching-hsieh-one-year-performance-1980-1981-55683) Tehching (Sam) Hsieh
 
+[oneseconds: having a different kind of facial](http://vimeo.com/5769130) datamosh face subsitution
+
+[Something](http://www.youtube.com/watch?v=dZfmPREbTd8) by Cyriak, tricky compositing
+
 # Installation
 
 _Where the presentation of the work is more important._
@@ -43,6 +47,8 @@ _Where the work only exists when someone plays with it._
 [All the Universe is Full of the Lives of Perfect Creatures](http://vimeo.com/35262930) by Karolina Sobecka
 
 [Typeface2] (http://vimeo.com/9587564) by Mary Huang
+
+[Live facemapping at Aphex Twin show](http://www.youtube.com/watch?v=bG4rPnl504s) by Weirdcore. Originally from Windowlicker [video](http://www.youtube.com/watch?v=JAt6jpBmHHM) and album cover. Also [MIA Face(book) mapping](http://vimeo.com/16727734).
 
 # Still
 
