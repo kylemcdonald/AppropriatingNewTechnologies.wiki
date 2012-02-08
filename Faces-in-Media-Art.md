@@ -59,6 +59,8 @@ _Where the work only exists when someone plays with it._
 
 [Cheeseplotter](http://www.undef.ch/cheeseplotter) by Martin Fuchs 
 
+[Surface Tension](http://www.lozano-hemmer.com/surface_tension.php) by Rafael Lozano-Hemmer
+
 # Still
 
 _Where the work does not have a significant temporal component._
