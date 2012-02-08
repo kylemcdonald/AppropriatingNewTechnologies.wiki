@@ -57,6 +57,8 @@ _Where the work only exists when someone plays with it._
 
 [Live facemapping at Aphex Twin show](http://www.youtube.com/watch?v=bG4rPnl504s) by Weirdcore. Originally from Windowlicker [video](http://www.youtube.com/watch?v=JAt6jpBmHHM) and album cover. Also [MIA Face(book) mapping](http://vimeo.com/16727734).
 
+[Cheeseplotter](http://www.undef.ch/cheeseplotter) by Martin Fuchs 
+
 # Still
 
 _Where the work does not have a significant temporal component._
