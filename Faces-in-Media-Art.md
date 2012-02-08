@@ -31,6 +31,8 @@ _Where the presentation of the work is more important._
 
 [Tim Hawkinson's piece "Emotor"] (http://www.youtube.com/watch?v=ZVNI6OZwyJc)
 
+[Dis-Armor Project]http://web.mit.edu/idg/disarmor.html//Krzysztof Wodiczko
+
 # Interactive
 
 _Where the work only exists when someone plays with it._
