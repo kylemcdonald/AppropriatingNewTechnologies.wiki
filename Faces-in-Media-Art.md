@@ -28,6 +28,9 @@ _Where the presentation of the work is more important._
 
 [Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
 
+
+[Tim Hawkinson's piece "Emotor"] (http://www.youtube.com/watch?v=ZVNI6OZwyJc)
+
 # Interactive
 
 _Where the work only exists when someone plays with it._
