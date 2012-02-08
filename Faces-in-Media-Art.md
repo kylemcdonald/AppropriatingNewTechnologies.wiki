@@ -64,3 +64,5 @@ _Where the work does not have a significant temporal component._
 [Face Corset-Paddy Hartley- kind of kitschy but interesting] (http://www.paddyhartley.com/face-corset/face-corset/)
 
 [The Interstitial Space Helmet (ISH)-James Auger and Jimmy Loizeau](http://www.auger-loizeau.com/index.php?id=8)
+
+[ Ann Hamilton- Photographer uses mouth as a camera](http://www.petapixel.com/2011/06/13/photographer-uses-mouth-as-a-camera/)
