@@ -60,4 +60,4 @@ _Where the work does not have a significant temporal component._
 
 [Face Corset] (http://www.paddyhartley.com/face-corset/face-corset/)
 
-[The Interstitial Space Helmet (ISH)](http://www.auger-loizeau.com/index.php?id=8)
+[The Interstitial Space Helmet (ISH)-James Auger and Jimmy Loizeau](http://www.auger-loizeau.com/index.php?id=8)
