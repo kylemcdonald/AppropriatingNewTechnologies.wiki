@@ -66,3 +66,5 @@ _Where the work does not have a significant temporal component._
 [The Interstitial Space Helmet (ISH)-James Auger and Jimmy Loizeau](http://www.auger-loizeau.com/index.php?id=8)
 
 [ Ann Hamilton- Photographer uses mouth as a camera](http://www.petapixel.com/2011/06/13/photographer-uses-mouth-as-a-camera/)
+
+[ Hyungkoo Lee- Objectuals](http://coilhouse.net/2009/07/hyung-koolees-objectuals-and-the-constant-siege/)
