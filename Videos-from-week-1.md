@@ -10,6 +10,7 @@ Place a link to your video from the week 1 assignment here.
 * Deqing: [chat roulette mask trick](http://youtu.be/1t8B2uQAuv4)
 * Genevieve: [head spin] (http://www.youtube.com/watch?v=gFWX_bWv2lI)
 * kimi: [rayban vision] (http://www.http://vimeo.com/36261292)
+* Justin: [just the basics -- a B&W upside down face0] (http://dl.dropbox.com/u/9365623/antweek1.mov)
 # Auditing
 
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
