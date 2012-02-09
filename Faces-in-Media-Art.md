@@ -79,3 +79,5 @@ _Where the work does not have a significant temporal component._
 [Jack Kalish - Sound Affects](http://vimeo.com/33884207)
 
 [Jeremy Bailey, Video Paint 3.0 (old news ryte?)] (http://jeremybailey.net/videoPaint3.html)
+
+[Vito Acconci, Pryings (classic)] (http://www.ubu.com/film/acconci_pryings.html)
