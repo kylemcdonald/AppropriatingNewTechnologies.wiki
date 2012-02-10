@@ -6,3 +6,4 @@ Post documentation of your second week assignment here.
 * [CHOMP CHOMP](http://www.levinegabriella.com/2012/02/fat-lip/) Gabriella
 * [EigenMe](http://noletterword.com/blog/wp-content/uploads/2012/02/out_averageImage.bmp) Stepan (pardon the averageface)
 * [FaceDOM](http://sklise.s3.amazonaws.com/itp/appnewtech/facedom-demo1.mov) Steve [src](https://github.com/stevenklise/AppropriatingNewTechnologies/tree/master/week2)
+* [Ivana & Jackie- well..chat roulete face substitution](http://www.youtube.com/watch?v=zQytdn67DVY&feature=youtu.be)
