@@ -28,7 +28,6 @@ _Where the presentation of the work is more important._
 
 [Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
 
-
 [Tim Hawkinson's piece "Emotor"] (http://www.youtube.com/watch?v=ZVNI6OZwyJc)
 
 [Dis-Armor Project-Krzysztof Wodiczko](http://web.mit.edu/idg/disarmor.html)
@@ -62,6 +61,8 @@ _Where the work only exists when someone plays with it._
 [Surface Tension](http://www.lozano-hemmer.com/surface_tension.php) by Rafael Lozano-Hemmer
 
 [Drawing arcs with my eyebrows / Untitled] (http://vimeo.com/28955706) by Jeremy Abbett
+
+[Eyecode](http://www.flong.com/projects/eyecode/) (2007) Golan Levin, 2007
 
 # Still
 
