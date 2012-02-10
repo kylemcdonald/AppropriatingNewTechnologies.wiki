@@ -61,6 +61,8 @@ _Where the work only exists when someone plays with it._
 
 [Surface Tension](http://www.lozano-hemmer.com/surface_tension.php) by Rafael Lozano-Hemmer
 
+[Drawing arcs with my eyebrows / Untitled] (http://vimeo.com/28955706) by Jeremy Abbett
+
 # Still
 
 _Where the work does not have a significant temporal component._
