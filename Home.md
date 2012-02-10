@@ -10,12 +10,16 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 * [[XSS (Cross Site Scripting)]]
 
-* [[Videos from Week 1]]
+* [[Week 1 Assignment Documentation]]
 
 # [[Week 2]]
 
-* [[Faces in Media Art]]
-
 * [[Week 2 Chat]]
 
+* [[Faces in Media Art]]
+
 * [[Week 2 Assignment Documentation]]
+
+# [[Week 3]]
+
+* [[Week 3 Chat]]
