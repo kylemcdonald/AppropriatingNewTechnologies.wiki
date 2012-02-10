@@ -20,6 +20,8 @@ _Where the presentation of the video is less important._
 
 [L'homme 100 têtes](http://vimeo.com/2107116) by JUL & MAT, 100 and one faces
 
+[Chiddy Bang – “Opposite of Adults”](http://www.youtube.com/watch?v=McRgkE_vgjU) (2010) by Ben Dickinson and Duncan Skiles
+
 # Installation
 
 _Where the presentation of the work is more important._
@@ -27,7 +29,6 @@ _Where the presentation of the work is more important._
 [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) (2008) by Alan Dunning and Paul Woodrow
 
 [Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
-
 
 [Tim Hawkinson's piece "Emotor"] (http://www.youtube.com/watch?v=ZVNI6OZwyJc)
 
@@ -62,6 +63,8 @@ _Where the work only exists when someone plays with it._
 [Surface Tension](http://www.lozano-hemmer.com/surface_tension.php) by Rafael Lozano-Hemmer
 
 [Drawing arcs with my eyebrows / Untitled] (http://vimeo.com/28955706) by Jeremy Abbett
+
+[Eyecode](http://www.flong.com/projects/eyecode/) (2007) Golan Levin, 2007
 
 # Still
 
