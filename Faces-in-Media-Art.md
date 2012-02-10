@@ -20,6 +20,8 @@ _Where the presentation of the video is less important._
 
 [L'homme 100 têtes](http://vimeo.com/2107116) by JUL & MAT, 100 and one faces
 
+[Chiddy Bang – “Opposite of Adults”](http://www.youtube.com/watch?v=McRgkE_vgjU) (2010) by Ben Dickinson and Duncan Skiles
+
 # Installation
 
 _Where the presentation of the work is more important._
