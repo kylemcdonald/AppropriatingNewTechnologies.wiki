@@ -25,3 +25,5 @@ To create a new page, just edit this one, create a link with the name of the pag
 * [[Week 3 Chat]]
 
 * [[Kinect in Media Art]]
+
+* [[Week 3 Assignment Documentation]]
