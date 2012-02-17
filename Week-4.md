@@ -19,7 +19,7 @@ Kyle is an engineer and hacker known for his pioneering [teledildonics](http://w
 
 * How to use the XCode debugger
 * How to use the OpenGL Shader Builder
-* Informal openFrameworks vs Processing mention
+* Informal openFrameworks vs Processing reference and architecture overview (single file example)
 
 ### Upcoming
 
@@ -50,6 +50,12 @@ Phil Stearns has been working with circuit bent cameras and databent files for h
 ### Datamoshing and Glitch Pop
 
 [Flickr Glitch Pool](https://secure.flickr.com/groups/glitches/)
+
+[Boyz by MIA](https://vimeo.com/1751193) by Weirdcore (2007)
+
+[Pixel Bleed](http://rhizome.org/editorial/2009/feb/25/pixel-bleed/) overview from Rhizome (2009)
+
+[Kanye West gets scooped](http://www.mtv.com/news/articles/1605281/kanye-west-rushes-new-video-onto-his-web-site.jhtml) covered by MTV (2009)
 
 ## Guess the Technique
 
@@ -119,39 +125,11 @@ Hopefully you should see that variables are not the memory themselves. Variables
 2. On the right hand side, the `&` symbol is called the "reference operator". This is a way of asking `myChar`, "what is the address of the chunk of memory you're tagging?"
 3. The `=` operator saves the address of `myChar` in the newly allocated pointer.
 
-To jump ahead a bit:
-
-	int myIntArray[512];
-	for(int i = 0; i < 512; i++) {
-		myIntArray[i]++;
-	}
-
-This does a few things:
-
-1. Allocates a chunk of memory (when the app starts up, "statically") of `4 x 512 = 2048` bytes, which is just a big collection of `int` data.
-2. Sets each `int` chunk of memory in the array to one greater than the current value. Most of the time, the current value will be `0` because statically allocated memory is often cleared just before the app gets going.
-
-Then there is the dynamic version:
-
-	int* myIntArray = new int[512];
-	for(int i = 0; i < 512; i++) {
-		myIntArray[i]++;
-	}
-	delete [] myIntArray;
-
-This also does a few things:
-
-1. `new int[n]` allocates the same chunk of memory, but only when this code is run ("dynamically"). Not when the app starts up ("statically").
-2. Sets each `int` chunk of memory in the array to one greater than the current value. Because this memory was allocated dynamically, "on the fly", it could be anything. It's probably leftover data from some other application, or from this application.
-3. The allocated memory is all deleted.
-
-All of these things are happening inside a `vector<int>` or any other kind of `vector<>` you might use. But when we use these things directly, it's easier for something to go wrong in an interesting way.
-
 The reality is more complicated due to things like CPU emulation in virtual machines, and data execution prevention ([DEP](https://en.wikipedia.org/wiki/Data_execution_prevention)). For a computer scientist's explanation of pointers, still excluding these exceptions, see "[Pointers explained](http://nuclear.mutantstargoat.com/articles/pointers_explained.pdf)".
 
-### UnclearedFboExample
+### UnclearedTextureExample
 
-### UninitializedVariableExample
+This is one of the most common pure glitches. To get this one running, you should try filling up your graphics card first with textures from a visually heavy application. I like testing with [Nokia WebGL Maps](http://maps3d.svc.nokia.com/webgl/) or Google Earth.
 
 ### imageCompressionExample
 
@@ -165,15 +143,38 @@ Glitch-alike is what happens when you pursue glitches intentionally; especially 
 
 ### RandomExample
 
+Randomness is often featured in glitch-alike work, drawing on the older history of noise. Here is an example of generating randomness without a built in `random()` function.
+
+### BytebeatExample
+
+Bytebeat is a new subgenre within the demoscene that has emerged from one guy named [Viznut](http://countercomplex.blogspot.com/2011/10/algorithmic-symphonies-from-one-line-of.html) who is on a personal mission to create what he calls [computationally minimal art](http://computermusicblog.com/blog/?p=1282). It falls somewhere on the border between glitch, lo-fi, and demoscene. This example shows how to use a shader to livecode bytebeat. You don't need to understand how it works completely, but you're welcome to experiment with it.
+
 ### GenerativeCodeExample
+
+This example is the most advanced of the bunch. It automatically generates bytebeat using the OneLiner class. Again, you don't need to understand how it works completely.
 
 ## Other
 
-### GifEncoderExample
+### ofxGifEncoder
+
+Jesus Gollonet has posted an addon for exporting animated GIFs from openFrameworks called [ofxGifEncoder](https://github.com/jesusgollonet/ofxGifEncoder)
 
 # Assignment
 
-First: I have to be gone next week, what should we do?
+Pick one or more of the following:
+
+* Find a glitch online, and stare at it until you understand it. Recreate it. The Flickr pool is a good place to look. The easiest technique to reverse would probably be Kim Asendorf's [pixel sorting](http://kimasendorf.com/sorted-aerial/) aesthetic.
+* Try to remember a glitch you once saw in your own code, and recreate it. Turn it into something you prefer over what you were originally trying to create.
+* Take code that works, but that you don't understand, and introduce interesting mistakes into it. See the [breakout workshop](http://www.trsp.net/teaching/gamemod/).
+* How many different formats can you transcode (databend) your data between?
+* Do all the reading, and write a one page blog post that contributes a new perspective to glitch studies.
+* Take advantage of [WebGL texture leaks](http://www.contextis.com/research/blog/webgl2/) for artistic purposes.
+* Write a wrapper for any format (video, image, sound) that allows you to manipulate the data on its "own terms", so instead of mindlessly moving bits around, only tweak things in highly controlled ways. Tame the glitch.
+* Create a new file format that degrades in pleasant ways. See [extrafile](http://extrafile.org/) by Kim Asendorf.
+* Connect your glitches to the physical or virtual environment. Can you make data degradation part of a natural, expected process? See [temporary.cc](http://www.stfj.net/data2010/temporary.html) by Zach Gage. Can you send your data into the real world, and bring it back? See [Future Fragments](https://secure.flickr.com/photos/kylemcdonald/sets/72157608915887288/)
+* Do anything with PDF. See Ben Fry's [Frankenfont](http://fathom.info/frankenfont/)
+
+I'm not going to exclude any techniques, but if you want to use something as generic as datamoshing your work better be incredible.
 
 ## Project Link
 
