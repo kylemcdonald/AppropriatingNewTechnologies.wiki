@@ -167,9 +167,9 @@ Pick one or more of the following:
 * Try to remember a glitch you once saw in your own code, and recreate it. Turn it into something you prefer over what you were originally trying to create.
 * Take code that works, but that you don't understand, and introduce interesting mistakes into it. See the [breakout workshop](http://www.trsp.net/teaching/gamemod/).
 * How many different formats can you transcode (databend) your data between?
-* Do all the reading, and write a one page blog post that contributes a new perspective to glitch studies.
+* Do all the reading (skimming through Moradi's thesis or Glitch Moment(um) as necessary), and write a one page blog post that contributes some new thoughts on glitch studies. Either by critiquing or synthesizing the perspectives you've soaked up from the reading, or by adding a new perspective from first principles, or incorporating other texts, or based on cultural observation.
 * Take advantage of [WebGL texture leaks](http://www.contextis.com/research/blog/webgl2/) for artistic purposes.
-* Write a wrapper for any format (video, image, sound) that allows you to manipulate the data on its "own terms", so instead of mindlessly moving bits around, only tweak things in highly controlled ways. Tame the glitch.
+* Write a wrapper for any format (video, image, sound, etc.) that allows you to manipulate the data on its "own terms", so instead of mindlessly moving bits around, you only tweak things in highly controlled ways. Tame the glitch.
 * Create a new file format that degrades in pleasant ways. See [extrafile](http://extrafile.org/) by Kim Asendorf.
 * Connect your glitches to the physical or virtual environment. Can you make data degradation part of a natural, expected process? See [temporary.cc](http://www.stfj.net/data2010/temporary.html) by Zach Gage. Can you send your data into the real world, and bring it back? See [Future Fragments](https://secure.flickr.com/photos/kylemcdonald/sets/72157608915887288/)
 * Do anything with PDF. See Ben Fry's [Frankenfont](http://fathom.info/frankenfont/)
@@ -191,3 +191,5 @@ Finally, add a link to your favorite glitch project on the wiki.
 [Vernacular of File Formats](http://www.slideshare.net/r00s/lofi-rosa-menkman-a-vernacular-of-file-formats?from=embed) by Rosa Menkman (2010)
 
 [Glitch Studies Manifesto 2](http://dl.dropbox.com/u/17713740/Glitch%20Studies%20Manifesto%20rewrite%20for%20Video%20Vortex%202%20reader.pdf) by Rosa Menkman (2011), originally from 2010.
+
+[The Glitch Moment(um)](http://networkcultures.org/wpmu/portal/publications/network-notebooks/no-04-the-glitch-momentum/) by Rosa Menkman (2011)
