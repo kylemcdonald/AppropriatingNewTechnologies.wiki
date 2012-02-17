@@ -1,5 +1,9 @@
 This week we're going to talk about glitch.
 
+# Guest [Kyle Machulis](http://www.nonpolynomial.com/about/) (Skype@11am)
+
+Kyle is an engineer and hacker known for his pioneering [teledildonics](http://www.slashdong.org/) work, significant contributions to Second Life and other virtual environments, and for reverse engineering/liberating consumer hardware like Kinect (as [OpenKinect](https://groups.google.com/group/openkinect/)), fitbit (as [OpenYou](http://www.openyou.org/)), the Novint Falcon, and many others. He even got the electric slide [released under Creative Commons](http://www.nonpolynomial.com/projects/electric-slide-lawsuit/). He's basically as close as you can get to a modern-day Superman without the spandex. Well, maybe there's a little spandex.
+
 # Class Notes
 
 ## Recovering
@@ -166,10 +170,6 @@ Glitch-alike is what happens when you pursue glitches intentionally; especially 
 ## Other
 
 ### GifEncoderExample
-
-# Guest: [Kyle Machulis](http://www.nonpolynomial.com/about/)
-
-Kyle is an engineer and hacker known for his pioneering [teledildonics](http://www.slashdong.org/) work, significant contributions to Second Life and other virtual environments, and for reverse engineering/liberating consumer hardware like Kinect (as [OpenKinect](https://groups.google.com/group/openkinect/)), fitbit (as [OpenYou](http://www.openyou.org/)), the Novint Falcon, and many others. He even got the electric slide [released under Creative Commons](http://www.nonpolynomial.com/projects/electric-slide-lawsuit/). He's basically as close as you can get to a modern-day Superman without the spandex. Well, maybe there's a little spandex.
 
 # Assignment
 
