@@ -33,15 +33,19 @@ This week we're going to talk about glitch.
 
 ### Databending
 
-Databending is based on an important revelation: all digital data is a collection of bits (really, bytes). There is an equality between data in this sense: you can always "pretend" one type of data is another type, assuming that the format is sufficiently compressed (looks like noise) or completely uncompressed (can take any value).
+Databending is based on an important revelation: all digital data is a collection of bits (really, bytes). There is an equality between data in this sense: you can always "pretend" one type of data is another type, assuming that the format is sufficiently compressed (looks like noise) or completely uncompressed (can take any value). The name comes from circuit bending, pioneered by [Reed Ghazala](http://www.anti-theory.com/) in the 60s.	
 
 [Nihil 01](https://secure.flickr.com/photos/null66913/2525281449/)
+
+"Databending" is most strongly associated in my mind with the Yahoo [Databenders](http://launch.groups.yahoo.com/group/databenders/) Group, which was most active in 2001-2003.
+
+A good hex editor (e.g., [Hex Fiend](http://ridiculousfish.com/hexfiend/)) is a almost a prerequisite for exploring this kind of glitch.
+
+Phil Stearns has been working with circuit bent cameras and databent files for his [Year of the Glitch](http://yearoftheglitch.tumblr.com/).
 
 ### Datamoshing and Glitch Pop
 
 [Flickr Glitch Pool](https://secure.flickr.com/groups/glitches/)
-
-[Year of the Glitch](http://yearoftheglitch.tumblr.com/)
 
 ## Guess the Technique
 
@@ -163,9 +167,13 @@ Glitch-alike is what happens when you pursue glitches intentionally; especially 
 
 ### GifEncoderExample
 
+# Guest: [Kyle Machulis](http://www.nonpolynomial.com/about/)
+
+Kyle is an engineer and hacker known for his pioneering [teledildonics](http://www.slashdong.org/) work, significant contributions to Second Life and other virtual environments, and for reverse engineering/liberating consumer hardware like Kinect (as [OpenKinect](https://groups.google.com/group/openkinect/)), fitbit (as [OpenYou](http://www.openyou.org/)), the Novint Falcon, and many others. He even got the electric slide [released under Creative Commons](http://www.nonpolynomial.com/projects/electric-slide-lawsuit/). He's basically as close as you can get to a modern-day Superman without the spandex. Well, maybe there's a little spandex.
+
 # Assignment
 
-I have to be gone next week, what should we do?
+First: I have to be gone next week, what should we do?
 
 ## Project Link
 
