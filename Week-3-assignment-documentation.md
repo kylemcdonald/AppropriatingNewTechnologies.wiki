@@ -2,6 +2,6 @@ Place a link to your documentation from the week 3 assignment here.
 
 # Enrolled
 
-* name:  [work title](http://url/) [source](http://github.com/)
+* Robbie Tilton:  [3D Cinemagraph Morph](http://robbietilton.com/3d-cinemagraph-morphing/) [source](https://github.com/rtilton1/AppropriatingNewTechnologies/tree/master/week3/3D_Cinamagraph_Multiple)
 
 # Auditing
