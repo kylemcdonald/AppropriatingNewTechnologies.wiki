@@ -22,8 +22,14 @@ To create a new page, just edit this one, create a link with the name of the pag
 
 # [[Week 3]]
 
-* [[Week 3 Chat]]
-
 * [[Kinect in Media Art]]
 
 * [[Week 3 Assignment Documentation]]
+
+# [[Week 4]]
+
+* [[Week 4 Chat]]
+
+* [[Glitch in Media Art]]
+
+* [[Week 4 Assignment Documentation]]
