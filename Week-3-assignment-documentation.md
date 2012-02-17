@@ -5,4 +5,6 @@ Place a link to your documentation from the week 3 assignment here.
 * Robbie Tilton:  [3D Cinemagraph Morph](http://robbietilton.com/3d-cinemagraph-morphing/) [source](https://github.com/rtilton1/AppropriatingNewTechnologies/tree/master/week3/3D_Cinamagraph_Multiple)
 * Deqing Sun:  [An unsuccessful try of Trimensional on laptop](https://docs.google.com/document/d/1slI_7Q7nPeBsNWl4hpl1cDEMOSuDUWfYaZLsX9nAuUw/edit) 
 
+* Justin lange: [attempt to capture w/ kinect and remap depth & RGB time in twixtor (FAIL) not yet a time machine] (https://docs.google.com/document/d/1_RyFKmRoORbYfxEB_l_oNsVny1-SMBuFm3WnN7eFWXo/edit)
+
 # Auditing
