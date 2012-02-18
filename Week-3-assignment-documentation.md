@@ -7,6 +7,6 @@ Place a link to your documentation from the week 3 assignment here.
 * Justin lange: [attempt to capture w/ kinect and remap depth & RGB time in twixtor (FAIL) not yet a time machine] (https://docs.google.com/document/d/1_RyFKmRoORbYfxEB_l_oNsVny1-SMBuFm3WnN7eFWXo/edit)
 * Steve Klise: GifClipper [src](https://github.com/stevenklise/AppropriatingNewTechnologies/tree/master/week3/GifClipper) : the code works but I need to make better gifs for it.
 * Gabriella Levine:   [onion chopped](http://www.levinegabriella.com/2012/02/onions/) 
-* yin liu:  [fleeting ](http://vimeo.com/36997236)  [(src)](https://github.com/yinnie/AppropriatingNewTechnologies/tree/master/week3/w3_hw)
+* yin liu:  [fleeting ](http://vimeo.com/36999759)  [(src)](https://github.com/yinnie/AppropriatingNewTechnologies/tree/master/week3/w3_hw)
 
 # Auditing
