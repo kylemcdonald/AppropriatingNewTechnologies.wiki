@@ -2,7 +2,7 @@
 
 _A tutorial demonstrates how to accomplish a task, while an example is runnable code that accompanies the tutorial._
 
-* A beginners guide to the GPU pipeline with examples using the relevant OF classes: ofTexture, ofShader, ofFbo, ofVbo, etc.
+* A beginners guide to the GPU pipeline with examples using the relevant OF classes: ofTexture, ofShader, ofFbo, ofVbo, etc. (this could also be conceptualized as a reference)
 
 ## Reference
 
