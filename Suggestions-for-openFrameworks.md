@@ -10,6 +10,8 @@ _A tutorial demonstrates how to accomplish a task, while an example is runnable 
 
 * Some ofAssimpLoader examples: loading a mesh, playing back existing mesh animations, controlling a rigged mesh. -- GAB
 
+* More resources for working with networking in OF: basic web API examples, socket communication examples, and tutorials. -- GAB
+
 ## Reference
 
 _A reference documents functionality. The [openFrameworks documentation](http://www.openframeworks.cc/documentation) is the primary reference._
