@@ -15,3 +15,5 @@ _A tutorial demonstrates how to accomplish a task, while an example is runnable 
 _A reference documents functionality. The [openFrameworks documentation](http://www.openframeworks.cc/documentation) is the primary reference._
 
 * Improved and featured (i.e. on openframeworks.cc) version of the P5-to-OF rosetta stone. -- GAB
+
+* Improved descriptions. For example, a widely used class and its first few methods usually have a few sentences or a paragraph explaining what they do, but these tend to fall off as you scroll down the page. Would be nice to have a description for each function in the online docs.
