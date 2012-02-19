@@ -8,6 +8,6 @@ Place a link to your documentation from the week 3 assignment here.
 * Steve Klise: GifClipper [src](https://github.com/stevenklise/AppropriatingNewTechnologies/tree/master/week3/GifClipper) : the code works but I need to make better gifs for it.
 * Gabriella Levine:   [onion chopped](http://www.levinegabriella.com/2012/02/onions/) 
 * yin liu:  [fleeting ](http://vimeo.com/37000935)  [(src)](https://github.com/yinnie/AppropriatingNewTechnologies/tree/master/week3/w3_hw)
-* Genevieve: [Amazon Test] (http://vimeo.com/37042503) [Process] (http://itp.nyu.edu/~gh726/ITProcess/2012/02/financial-data-meshes/)
+* Genevieve: [Amazon Test] (http://vimeo.com/37042503) | [Process] (http://itp.nyu.edu/~gh726/ITProcess/2012/02/financial-data-meshes/)
 
 # Auditing
