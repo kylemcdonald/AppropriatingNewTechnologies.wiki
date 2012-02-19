@@ -80,6 +80,8 @@ _Where the work does not have a significant temporal component._
 
 [ Hyungkoo Lee- Objectuals](http://www.lilyandlamb.com/1/post/2011/7/hyungkoo-lee-the-objectuals.html)
 
+[ Ashkan Honarvar - Faces series](http://www.ashkanhonarvar.com/?page_id=370)
+
 # Performance
 [Jack Kalish - Sound Affects](http://vimeo.com/33884207)
 
