@@ -9,5 +9,6 @@ Place a link to your documentation from the week 3 assignment here.
 * Gabriella Levine:   [onion chopped](http://www.levinegabriella.com/2012/02/onions/) 
 * yin liu:  [fleeting ](http://vimeo.com/37000935)  [(src)](https://github.com/yinnie/AppropriatingNewTechnologies/tree/master/week3/w3_hw)
 * Genevieve: [Amazon Test] (http://vimeo.com/37042503) | [Process] (http://itp.nyu.edu/~gh726/ITProcess/2012/02/financial-data-meshes/)
+* Jack Kalish: [Bending Light] (http://vimeo.com/37297104)
 
 # Auditing
