@@ -33,3 +33,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 * [[Glitch in Media Art]]
 
 * [[Week 4 Assignment Documentation]]
+
+# [[Week 5]]
+
+* [[Week 5 Assignment Documentation]]
