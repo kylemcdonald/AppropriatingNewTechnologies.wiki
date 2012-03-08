@@ -52,4 +52,6 @@ Download [here](https://github.com/kylemcdonald/AppropriatingNewTechnologies/dow
 
 # Assignment
 
+Make something awesome with one of these tools.
+
 I would ask for a link to your favorite eye tracking project, but I don't think there are enough this time.
