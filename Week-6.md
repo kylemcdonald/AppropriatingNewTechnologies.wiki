@@ -28,7 +28,7 @@ There are some great sites out there that let you practice classic intrusion tec
 
 #### Bar codes, QR codes, Steganography, Transcoding
 
-There is a huge genre of work that is just about transcoding, though the motivations of the artists are usually placed elsewhere. See Campbell's [Formula for Computer Art](http://www.jimcampbell.tv/portfolio/miscellaneous_references/) (2001). Steganography is the act of hiding data while you're doing this kind of transcoding. Bar codes and QR codes are related in that they are a sort of hidden message simply because they are not human-readable.
+There is a huge genre of work that is just about transcoding, though the motivations of the artists are usually placed elsewhere. See Campbell's [Formula for Computer Art](http://www.jimcampbell.tv/portfolio/miscellaneous_references/) (2001). Steganography is the act of hiding data while you're doing this kind of transcoding. Bar codes and QR codes are related in that they are a sort of hidden message simply because they are not human-readable. ([Pictures of People Scanning QR Codes](http://picturesofpeoplescanningqrcodes.tumblr.com/) [WTFQRCODES](http://wtfqrcodes.com/))
 
 #### Multitouch
 
