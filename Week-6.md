@@ -90,9 +90,11 @@ If you can detect the percussive sounds from a signal, and then figure out how m
 
 #### Autocorrelation
 
-Autocorrelation is more robust. It's based on multiplying a time-shifted version of a signal against itself, and summing the result. If the value is large, then the signal is "in time" with itself at that offset. If the value is small, the signal is "out of time" with itself. You can do this at multiple time offsets and look for the largest value to find the peak.
+Autocorrelation is a little more robust. It's based on multiplying a time-shifted version of a signal against itself, and summing the result. If the value is large, then the signal is "in time" with itself at that offset. If the value is small, the signal is "out of time" with itself. You can do this at multiple time offsets and look for the largest value to find the peak. Sometimes it makes more sense to try autocorrelation on the amplitude rather than the signal directly.
 
-Sometimes it makes more sense to try autocorrelation on the amplitude rather than the signal directly.
+#### FFT based techniques
+
+See [ofxBeatTracking](https://github.com/zenwerk/ofxBeatTracking) and [BeatDetectionAlgorithms.pdf](http://www.flipcode.com/misc/BeatDetectionAlgorithms.pdf) for more advanced techniques.
 
 ### Vowels and Phonetic Analysis
 
@@ -110,7 +112,15 @@ Siri is pretty good at recognition, and the protocol has been opened and [approp
 
 Speech recognition has recently been a very [military-funded](https://en.wikipedia.org/wiki/Speech_recognition#Military) technology.
 
+### A few more things
+
+What is going on with [ofxOnlineTimeWarp](https://github.com/Venetian/ofxOnlineTimeWarp)?
+
 # Reading Code Together
+
+## ofxFft examples
+
+We're going to dig through the examples inside ofxFft and figure out what's going on.
 
 ## Messa di Voce
 
