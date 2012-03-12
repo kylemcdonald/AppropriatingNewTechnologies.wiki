@@ -71,6 +71,7 @@ Fourier analysis is about taking a chunk of time from a signal and looking at it
 * [AudioPaint](http://www.nicolasfournel.com/audiopaint.htm)
 * [Ohm Pie](http://www.ohmpie.com/imageencode/) using [Sonic Visualizer](http://www.sonicvisualiser.org/)
 * [The Voice](http://www.seeingwithsound.com/adfailure2.shtml) seeing system
+* [Speaking Piano](https://www.youtube.com/watch?v=muCPjK4nGY4) by Peter Ablinger
 
 An important thing to note about all these examples: we hear sounds as evenly spaced in logarithmic frequency space, but Fourier analysis happens in linear frequency space. This means you get less apparent frequency resolution at the lower end, and more at the upper end. There are other techniques that attempts to reconcile this, but you're always making a tradeoff between time resolution and frequency resolution.
 
@@ -107,6 +108,8 @@ Vowels can be detected continuously based on tracking [formant](https://en.wikip
 Speech to text/speech recognition is very difficult. The details are way beyond the kind of explanation I give above, because it has a lot to do with prediction and building models about what sounds and words follow other sounds and words. If you've ever listened to someone in a noisy room for 5 seconds, not understanding what they're saying, and then the last word of the sentence brings everything together, you understand why speech to text is a difficult and interconnected problem.
 
 Some of the best services are currently maintained privately and only accessible via web services. The [Google Speech API](http://mikepultz.com/2011/03/accessing-google-speech-api-chrome-11/) is a good example, and it's been wrapped for openFrameworks by [ofxGSTT](https://github.com/fx-lange/ofxGSTT) (Linux only). OSX has some built in speech recognition at the OS level, and that's been wrapped into [ofxSpeech](https://github.com/latrokles/ofxSpeech). It needs a little love to get it running again. The idea with OSX speech recognition is that it's much easier to detect what someone is saying when there are only a few options, so you initialize it with a database of words.
+
+There is some work getting [Sphinx](http://cmusphinx.sourceforge.net/wiki/download/) from CMU to [work with openFrameworks](http://forum.openframeworks.cc/index.php/topic,488.0.html), including the addon [ofxAsr](http://forum.openframeworks.cc/index.php/topic,4202.0.html).
 
 Siri is pretty good at recognition, and the protocol has been opened and [appropriated](http://www.wired.com/gadgetlab/2011/11/siri-thermostat-hack/). Speaking of Siri and the voice, it's [worth mentioning](http://www.guardian.co.uk/lifeandstyle/the-womens-blog-with-jane-martinson/2011/oct/21/siri-apple-prejudice-behind-digital-voices) that UK Siri uses a male voice while the US Siri uses a female one.
 
