@@ -6,5 +6,6 @@ Place a link to your documentation from the week 4 assignment here.
 * Gabriella Levine: [More to come, just some experiments](http://www.levinegabriella.com/2012/02/2424/)
 * Jack Kalish: [575 Voices: I try to make my computer crash by singing a lot](http://vimeo.com/37504860)
 * yin liu: [experiments](http://www.eiyooo.com/?p=1047)
+* Kate Tibbetts: [JPG spiral of doom](http://vimeo.com/38699991)
 
 # Auditing
