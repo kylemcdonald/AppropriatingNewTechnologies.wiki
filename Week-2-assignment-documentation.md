@@ -8,3 +8,4 @@ Post documentation of your second week assignment here.
 * [FaceDOM](http://sklise.s3.amazonaws.com/itp/appnewtech/facedom-demo1.mov) Steve [src](https://github.com/stevenklise/AppropriatingNewTechnologies/tree/master/week2)
 * [Jack & Ivan - stealing faces](http://www.youtube.com/watch?v=zQytdn67DVY&feature=youtu.be)
 * [iClosed] (http://itp.nyu.edu/~jl4554/blog/?p=222) Justin Lange
+* [Emoticon Generator] (http://vimeo.com/38691528) Kate Tibbetts
