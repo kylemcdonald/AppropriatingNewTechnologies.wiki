@@ -13,6 +13,7 @@ Place a link to your video from the week 1 assignment here.
 * Justin: [just the basics -- a B&W upside down face0] (http://dl.dropbox.com/u/9365623/antweek1.mov)
 * Luis: [Y So Srs Chatroulette?] (https://vimeo.com/36675492)
 * Kate: [Surprised Neighbor] (http://vimeo.com/38417421)
+* Kaitlin [mask embed] (http://itp.nyu.edu/~ktl243/blog/?p=369)
 # Auditing
 
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
