@@ -9,3 +9,4 @@ Post documentation of your second week assignment here.
 * [Jack & Ivan - stealing faces](http://www.youtube.com/watch?v=zQytdn67DVY&feature=youtu.be)
 * [iClosed] (http://itp.nyu.edu/~jl4554/blog/?p=222) Justin Lange
 * [Emoticon Generator] (http://vimeo.com/38691528) Kate Tibbetts
+* [face masks] (http://itp.nyu.edu/~ktl243/blog/?p=330) Kaitlin Till-Landry
