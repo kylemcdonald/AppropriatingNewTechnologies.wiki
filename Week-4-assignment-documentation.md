@@ -8,5 +8,6 @@ Place a link to your documentation from the week 4 assignment here.
 * yin liu: [experiments](http://www.eiyooo.com/?p=1047)
 * Kate Tibbetts: [JPG spiral of doom](http://vimeo.com/38699991)
 * Robbie Tilton: (Glitch Depth Field) [http://robbietilton.com/glitch-alike-within-kinect-depth-field/]
+* Kaitlin Till-Landry: (glitched strawberry gif) [http://itp.nyu.edu/~ktl243/blog/?p=316]
 
 # Auditing
