@@ -39,3 +39,7 @@ To create a new page, just edit this one, create a link with the name of the pag
 * [[Week 5 Assignment Documentation]]
 
 # [[Week 6]]
+
+* No assignment this week, focus on your final projects.
+
+# [[Week 7]]
