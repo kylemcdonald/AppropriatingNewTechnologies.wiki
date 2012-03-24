@@ -1,0 +1,1 @@
+This week we're focusing on your final projects for the class. Please add your links to this page just like with previous assignments.
