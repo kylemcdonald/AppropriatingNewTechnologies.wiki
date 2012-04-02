@@ -10,3 +10,4 @@ Post documentation of your second week assignment here.
 * [iClosed] (http://itp.nyu.edu/~jl4554/blog/?p=222) Justin Lange
 * [Emoticon Generator] (http://vimeo.com/38691528) Kate Tibbetts
 * [face masks] (http://itp.nyu.edu/~ktl243/blog/?p=330) Kaitlin Till-Landry
+* [face time machine] (https://github.com/dmak78/AppropriatingNewTechnologies/tree/master/projects/Week2-FaceTimeMachine) Kevin Bleich
