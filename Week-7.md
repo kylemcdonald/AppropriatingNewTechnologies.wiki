@@ -1,1 +1,3 @@
 This week we're focusing on your final projects for the class. Please add your links to this page just like with previous assignments.
+
+* Jack Kalish : [I am sitting in front of my computer](http://vimeo.com/40750891)
