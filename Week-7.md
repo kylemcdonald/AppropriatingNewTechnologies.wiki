@@ -3,4 +3,4 @@ This week we're focusing on your final projects for the class. Please add your l
 * Jack Kalish : [I am sitting in front of my computer](http://vimeo.com/40758269)
 * Gabriella levine & Yin Liu : [FaceBank](http://gabriellalevine.com/FACE_BANK)
 * Ivana Basic : [http://ivanabasic.com/index.php?/interactive/trial-version-of-the-sky/]
-* Merche Blasco : [http://itp.nyu.edu/~mbe230/blogmer/2012/04/larynxtrone/] (Larynxtrone)
+* Merche Blasco : [Larynxtrone] (http://itp.nyu.edu/~mbe230/blogmer/2012/04/larynxtrone/) 
