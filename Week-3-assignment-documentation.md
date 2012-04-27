@@ -13,6 +13,7 @@ Place a link to your documentation from the week 3 assignment here.
 * Kate Tibbetts: [Enhanced 3d] (http://vimeo.com/38674183)
 * Kaitlin: [Self Portrait] (http://vimeo.com/39035956)
 * Kevin: [3D Model Normal/Vertex Augmentation] (https://github.com/dmak78/AppropriatingNewTechnologies/tree/master/projects/Week3-3DModelManipulation)
+* Merche Blasco: [El ataque de los yogures] (http://itp.nyu.edu/~mbe230/blogmer/2012/04/drilling-holes/)
 # Auditing
 
 * Ivana Basic: [ Quiet] (http://ivanabasic.com/index.php?/movement/quiet/) 
