@@ -15,6 +15,7 @@ Place a link to your video from the week 1 assignment here.
 * Kate: [Surprised Neighbor] (http://vimeo.com/38417421)
 * Kaitlin [mask embed] (http://itp.nyu.edu/~ktl243/blog/?p=369)
 * Kevin [chat face switch] (http://vimeo.com/39665029)
+* Ali Sajjad [Double Chin] (http://blog.artificialsanity.net/2012/05/appropriating-new-technologies/)
 # Auditing
 
 * Will + Lia: [purple upside-down face](http://vimeo.com/36140847)
