@@ -10,5 +10,6 @@ Place a link to your documentation from the week 4 assignment here.
 * Robbie Tilton: (Glitch Depth Field) [http://robbietilton.com/glitch-alike-within-kinect-depth-field/]
 * Kaitlin Till-Landry: (glitched strawberry gif) [http://itp.nyu.edu/~ktl243/blog/?p=316]
 * Merche Blasco : (Lost souds) [http://itp.nyu.edu/~mbe230/blogmer/2012/04/lost-sounds/]
+* kimi spencer :: (glitch) [https://vimeo.com/41618354]
 
 # Auditing
