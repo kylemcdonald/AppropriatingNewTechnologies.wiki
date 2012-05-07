@@ -6,3 +6,4 @@ This week we're focusing on your final projects for the class. Please add your l
 * Merche Blasco : [Larynxtrone] (http://itp.nyu.edu/~mbe230/blogmer/2012/04/larynxtrone/) 
 * Ali Sajjadi : [Mosh Mural] (http://blog.artificialsanity.net/2012/05/mosh-mural-a-teaser/)
 * kimi spencer :: [data moshing effect.] (https://vimeo.com/41621944)
+* Steve Klise : [FaceDOM v2](http://vimeo.com/39049775)
