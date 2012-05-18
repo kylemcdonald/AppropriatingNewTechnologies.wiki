@@ -11,6 +11,6 @@ Place a link to your documentation from the week 4 assignment here.
 * Kaitlin Till-Landry: (glitched strawberry gif) [http://itp.nyu.edu/~ktl243/blog/?p=316]
 * Merche Blasco : (Lost souds) [http://itp.nyu.edu/~mbe230/blogmer/2012/04/lost-sounds/]
 * kimi spencer :: [panda express.] (https://vimeo.com/41618354)
-* Jsutin Lange: [re(decompose)] (https://vimeo.com/37827692)
+* Justin Lange: [re(decompose) -- reglitch a piece I made when I thought I knew what glitch was] (https://vimeo.com/37827692)
 
 # Auditing
