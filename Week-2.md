@@ -24,25 +24,25 @@ When talking about computers vision and faces, there are three major modifiers o
 
 ![Face Detection](https://upload.wikimedia.org/wikipedia/commons/e/ef/Face_detection.jpg)
 
-1. _Detection_ is a binary classification task. That means it's only about deciding whether something is a face or not. _Detection_ means knowing the difference between a face and a non-face.
+* _Detection_ is a binary classification task. That means it's only about deciding whether something is a face or not. _Detection_ means knowing the difference between a face and a non-face.
 
 ![Eigen Faces](https://upload.wikimedia.org/wikipedia/commons/6/67/Eigenfaces.png)
 
-2. _Recognition_ is about association, or naming. _Recognition_ means knowing the difference between my face and your face.
+* _Recognition_ is about association, or naming. _Recognition_ means knowing the difference between my face and your face.
 
 ![Face tracking with ASM](https://farm3.staticflickr.com/2423/3865447501_4aef3b9ccd_o.jpg)
 
-3. _Tracking_ is about detection, and possibly recognition, over time. _Tracking_ means knowing that the face in this frame of video is the same as the face in the last frame of video.
+* _Tracking_ is about detection, and possibly recognition, over time. _Tracking_ means knowing that the face in this frame of video is the same as the face in the last frame of video.
 
 When you start talking about properties of the face itself, you will also hear:
 
 ![Pose estimation](http://yangxu.me/LocalImage/experience/pose_img.png)
 
-1. _Pose_ describes the position and orientation of the face.
+* _Pose_ describes the position and orientation of the face.
 
 ![Expression estimation](http://www.eecs.qmul.ac.uk/~ioannisp/HumanMotionAnalysis/expressions.jpg)
 
-2. _Expression_ describes the gesture the face is making.
+* _Expression_ describes the gesture the face is making.
 
 ## History
 
@@ -52,13 +52,21 @@ As early as the 1960s, computers were aiding humans with face identification. [W
 
 In 1988/89 researchers developed techniques for automatically recognizing faces if the face was already aligned and normalized. They used techniques like principal components analysis, and neural networks for classification. In 1991 this technique was extended to face detection.
 
+![FERET Excerpt](http://vismod.media.mit.edu/vismod/demos/facerec/Images/feret_photobook.gif)
+
 One of the first databases to offer a baseline for comparing different algorithms was called [The Facial Recognition Technology (FERET) Database](http://www.itl.nist.gov/iad/humanid/feret/feret_master.html). It was developed from 1993-1997 and is still in use today. 
 
 > The goal of the FERET program was to develop automatic face recognition capabilities that could be employed to assist security, intelligence, and law enforcement personnel in the performance of their duties. ... Total funding for the program was in excess of $6.5 million. ([NIST](http://www.nist.gov/itl/iad/ig/feret.cfm))
 
+To get a better idea of what these faces look like, watch [this video](https://www.youtube.com/watch?v=xUiAOWAmIls) that shows the result of some code run on the database.
+
 Face recognition became especially controversial in 2001:
 
 > The technology first captured the public’s attention from the media reaction to a trial implementation at the January 2001 Super Bowl, which captured surveillance images and compared them to a database of digital mugshots. ([US Government Subcommittee on Biometrics](www.biometrics.gov/Documents/facerec.pdf))
+
+![Face Finder from Visage](http://www.policemag.com/_Images/articles/PO1002facial-5-2.jpg)
+
+![Visionics Face DB](http://www.policemag.com/_Images/articles/PO1002facial-6-2.jpg)
 
 Wired has a [good article](http://www.wired.com/politics/law/news/2001/02/41571) with some thoughts on whether it was constitutional, and relating some of the fears at the time.
 
@@ -80,7 +88,9 @@ Today, the combination of face detection with publicly available social network 
 
 > Our study is less about face recognition and more about privacy concerns raised by the convergence of various technologies. There is no obvious answer and solution to the privacy concerns raised by widely available face recognition and identified (or identifiable) facial images. Google's Eric Schmidt observed that, in the future, young individuals may be entitled to change their names to disown youthful improprieties. It is much harder, however, to change someone's face.
 
-Reading [more of this research](https://www.blackhat.com/docs/webcast/acquisti-face-BH-Webinar-2012-out.pdf) there's a Catch-22: the reason they can do this kind of matching is because there's a ton of data online, but in the future it will take more time to match people because there will be too much data online. As an aside, it's worth noting that that this research is partially funded by the U.S. Army Research Office. 
+Reading [more of this research](https://www.blackhat.com/docs/webcast/acquisti-face-BH-Webinar-2012-out.pdf) there's a Catch-22: the reason they can do this kind of matching is because there's a ton of data online, but in the future it will take more time to match people because there will be too much data online. As an aside, it's worth noting that that this research is partially funded by the U.S. Army Research Office.
+
+This kind of research is dispersing into pop culture with games like [Watch Dogs](https://www.youtube.com/watch?v=xU7WGAJPRRw). 
 
 ## Science of the Face
 
@@ -95,6 +105,8 @@ Some of the expressions described by FACS occur for very short bursts of time li
 Ken Perlin has a [great example](http://mrl.nyu.edu/~perlin/facedemo/) of a randomized FACS system. I've done some experiments with [randomized, unshaded FACS systems](http://www.openprocessing.org/visuals/?visualID=2062) and using [FFT bins to determine the action unit weights](http://www.openprocessing.org/visuals/?visualID=2067).
 
 If an expression changes very slowly, we have difficulty keeping track of the change. This is called [change blindness to gradual face changes](http://srsc.ulb.ac.be/axcwww/papers/pdf/06-PB.pdf).
+
+![Daito](http://www.blogcdn.com/japanese.engadget.com/media/2008/10/smile.jpg)
 
 Daito Manabe is obsessed with the idea of expression transfer, and has spent a lot of time sensing and actuating expressions. He is best know for his work [Electric Stimulus to Face -test3](https://www.youtube.com/watch?v=YxdlYFCp5Ic). Consider expression transfer in the context of our natural [empathic response to pain](http://www.livescience.com/1628-study-people-literally-feel-pain.html).
 
