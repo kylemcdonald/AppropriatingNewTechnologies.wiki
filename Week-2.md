@@ -22,13 +22,26 @@ The Facial Action Coding System (FACS) uses [46 dimensions](https://en.wikipedia
 
 When talking about computers vision and faces, there are three major modifiers on the word "face": detection, recognition, and tracking. Each of these has a specific meaning, though they are sometimes used loosely:
 
+![Face Detection](https://upload.wikimedia.org/wikipedia/commons/e/ef/Face_detection.jpg)
+
 1. _Detection_ is a binary classification task. That means it's only about deciding whether something is a face or not. _Detection_ means knowing the difference between a face and a non-face.
+
+![Eigen Faces](https://upload.wikimedia.org/wikipedia/commons/6/67/Eigenfaces.png)
+
 2. _Recognition_ is about association, or naming. _Recognition_ means knowing the difference between my face and your face.
+
+![Face tracking with ASM](https://farm3.staticflickr.com/2423/3865447501_4aef3b9ccd_o.jpg)
+
 3. _Tracking_ is about detection, and possibly recognition, over time. _Tracking_ means knowing that the face in this frame of video is the same as the face in the last frame of video.
 
 When you start talking about properties of the face itself, you will also hear:
 
+![Pose estimation](http://yangxu.me/LocalImage/experience/pose_img.png)
+
 1. _Pose_ describes the position and orientation of the face.
+
+![Expression estimation](http://www.eecs.qmul.ac.uk/~ioannisp/HumanMotionAnalysis/expressions.jpg)
+
 2. _Expression_ describes the gesture the face is making.
 
 ## History
