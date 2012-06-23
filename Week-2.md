@@ -4,9 +4,21 @@ This week we're going to talk about faces.
 
 ## Introduction
 
-![Face on Mars](http://science.nasa.gov/media/medialibrary/2001/08/28/ast24may_1_resources/pio_med.gif)
+![Face on Mars](https://upload.wikimedia.org/wikipedia/commons/3/38/Martian_face_viking.jpg)
 
-One of the most salient objects in our day-to-day life is the human face. Faces are so important that the impairment of our face-processing ability is seen as a disorder, called [prosopagnosia](https://en.wikipedia.org/wiki/Prosopagnosia) while unconsciously seeing faces where there are none is an almost universal kind of [pareidolia](https://en.wikipedia.org/wiki/Pareidolia). Without any effort, we maintain a massively multidimensional model that can recognize minor variations in shape and color. One theory says that [color vision evolved in apes to help us empathize](http://www.sciencedaily.com/releases/2006/03/060320221839.htm). Structurally, [Chernoff faces](https://en.wikipedia.org/wiki/Chernoff_faces) use [18 dimensions](http://eagereyes.org/criticism/chernoff-faces) while the Facial Action Coding System (FACS) uses [46 dimensions](https://en.wikipedia.org/wiki/Facial_Action_Coding_System).
+One of the most salient objects in our day-to-day life is the human face. Faces are so important that the impairment of our face-processing ability is seen as a disorder, called [prosopagnosia](https://en.wikipedia.org/wiki/Prosopagnosia) while unconsciously seeing faces where there are none is an almost universal kind of [pareidolia](https://en.wikipedia.org/wiki/Pareidolia).
+
+![Rods and Cones](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Cones_SMJ2_E.svg/287px-Cones_SMJ2_E.svg.png)
+
+Without any effort, we maintain a massively multidimensional model that can recognize minor variations in shape and color. One theory says that [color vision evolved in apes to help us empathize](http://www.sciencedaily.com/releases/2006/03/060320221839.htm).
+
+![Chernoff Faces](https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Chernoff_faces_for_evaluations_of_US_judges.svg/500px-Chernoff_faces_for_evaluations_of_US_judges.svg.png)
+
+Structurally, [Chernoff faces](https://en.wikipedia.org/wiki/Chernoff_faces) use [18 dimensions](http://eagereyes.org/criticism/chernoff-faces).
+
+![FACS](http://www.ecse.rpi.edu/~cvrl/tongy/aurecognition_files/image006.jpg)
+
+The Facial Action Coding System (FACS) uses [46 dimensions](https://en.wikipedia.org/wiki/Facial_Action_Coding_System).
 
 When talking about computers vision and faces, there are three major modifiers on the word "face": detection, recognition, and tracking. Each of these has a specific meaning, though they are sometimes used loosely:
 
