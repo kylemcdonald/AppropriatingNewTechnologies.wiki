@@ -112,25 +112,33 @@ Daito Manabe is obsessed with the idea of expression transfer, and has spent a l
 
 ## Averaging, Normalization, and Comparison of Faces
 
+![Jason Salavon](http://salavon.com/site_media/cache/58/f7/58f7e16d397231c46adfcdb10220208e.jpg)
+
 Though artists like [Jason Salavon](http://salavon.com/work/Class/grid/4/) have made entire careers out of averaging images, there is still plenty to explore. [The face of tomorrow](http://www.faceoftomorrow.com/) approaches face averaging with international perspective. Luke DuBois normalizes multiple faces over time: with [Britney](https://www.youtube.com/watch?v=6QbN8bn3Vno) he only uses images of the pop icon, in [Play](https://www.youtube.com/watch?v=VzFA11pQIIo) only the faces of Playboy centerfold models, and in [A more perfect union](https://www.youtube.com/watch?v=FWq4lk9JYBM&t=1m15s) he uses online dating profiles. All of Luke's faces are manually aligned using custom software where he defines the eye positions. Picasa's [Face movies](https://www.youtube.com/watch?v=fLQtssJDMMc) create a similar effect automatically.
 
-If you have just two eye positions, you can normalize or do a basic average of multiple faces. If you have an entire mesh you can explore more advanced topics like [face substitution](http://vimeo.com/29348533), [face morphing, and caricatures](http://gmeyer3.projects.cs.illinois.edu/cs498dwh/proj4/).
+![Mark and Emily](http://farm8.staticflickr.com/7028/6423583109_418cc0176b.jpg)
 
-And keep in mind, you don't have to warp peoples faces using a computer. You can also [ask them to pose](http://face2faceproject.com/).
+If you have just two eye positions, you can normalize or do a basic average of multiple faces. If you have an entire mesh you can explore more advanced topics like [face substitution](http://vimeo.com/29348533), [face morphing, and caricatures](http://gmeyer3.projects.cs.illinois.edu/cs498dwh/proj4/). Keith Lafuente has an excellent face substitution project called [Mark and Emily](http://cargocollective.com/KeithLafuente/Mark-Emily) that deals with sexual identity and cultural norms, and the relationship between identity and technology.
+
+And keep in mind, you don't have to warp peoples faces using a computer. You can always [ask them to pose](http://face2faceproject.com/).
 
 ## Smiling
 
 [The Machine Perception Toolbox (MPT)](http://mplab.ucsd.edu/grants/project1/free-software/mptwebsite/introduction.html) is a computer vision toolkit from UCSD. One of the unofficial releases supported smile detection, but there was no documentation. Theo Watson studied the structure of MPT and got an example compiling, eventually creating two wrappers (ofxSmile and ofxBlink) that used the undocumented features. From this wrapper came [Autosmiley](http://fffff.at/auto-smiley/), then I collaborated with Theo on [Happy Things](http://kylemcdonald.net/happythings/?mode=each).
 
+![Cheese](http://mpt4u.com/wp-content/uploads/2009/04/cheese-black.jpg)
+
 In 2003, the researchers behind MPT worked with Christian Moeller on "[Cheese](http://www.christian-moeller.com/display.php?project_id=36)", one of the best commentaries on computational face analysis yet.
 
-Computationally distinguishing a [genuine smile](https://en.wikipedia.org/wiki/Duchenne_smile) from a fake one is not trivial.
+Computationally distinguishing a [genuine smile](https://en.wikipedia.org/wiki/Duchenne_smile) from a fake one is not trivial. But there is a [new technique](https://www.youtube.com/watch?feature=player_embedded&v=MYmgCQjgXQU) that uses video instead of images to figure it out.
 
 ## Haar Detection (or Viola-Jones Detection)
 
 Haar object detection is the de facto standard for realtime face detection. The technique was developed in 2001 by Paul Viola and Michael Jones, so it is most properly called "[Viola-Jones Detection](https://en.wikipedia.org/wiki/Viola%E2%80%93Jones_object_detection_framework)", but because it uses "Haar-like features" it is often just called "Haar detection". Indeed, the OpenCV implementation is named `cvHaarDetectObjects()` or `CascadeClassifier::detectMultiScale()`. Haar detection is relevant because it takes advantage of two techniques. One is called [integral images](https://en.wikipedia.org/wiki/Integral_image), which speed up the feature evaluation. The other is called [AdaBoost](https://en.wikipedia.org/wiki/Adaboost), which reduces the number of features that need to be tested.
 
-One of the best demonstrations of how Haar detection works comes from a former ITP student, Adam Harvey: [OpenCV Face Detection: Visualized](http://vimeo.com/12774628). The video demonstrates how a decision tree containing thresholded classifiers can be evaluated at different scales on an image to detect an object.
+![Viola Jones](http://farm8.staticflickr.com/7205/6884354620_49503b7c3a_z.jpg)
+
+One of the best demonstrations of how Haar detection works comes from a former ITP student, Adam Harvey: [OpenCV Face Detection: Visualized](http://vimeo.com/12774628). The video demonstrates how a decision tree containing thresholded classifiers can be evaluated at different scales on an image to detect an object. There's an [interview with Adam](http://makematics.com/research/viola-jones/) where he describes how it works. Adam made this for a great project called [CV Dazzle](http://cvdazzle.com/) that explores techniques for fooling this algorithm with makeup. You can also avoid face recognition by [keeping your head tilted](https://vimeo.com/41861212).
 
 The object that is detected depends solely on the decision tree, and this decision tree is generated by training against a collection of positive and negative examples. This means that Haar detection can be used for any two dimensional object in a scale and translation invariant way. Haar detection cannot handle significant rotation in any axis, or skew, or significant color variations. The video [HP computers are racist](https://www.youtube.com/watch?v=t4DT3tQqgRM) popularized the fact that Haar detection is not robust against significant color variation.
 
@@ -142,10 +150,14 @@ You repeat this process for all the different features (there are thousands of t
 
 Haar detection will only tell you if and where a face is present, and how large it is. It doesn't know anything about orientation, the outline, or the expression.
 
+![ASM](http://www.mathworks.com/matlabcentral/fx_files/30845/2/screenshot.png)
+
 [Active Shape Models](https://en.wikipedia.org/wiki/Active_shape_model) (ASM) are an advanced detection technique that tries to fit a shape to an object. It uses external information (like Haar detection) to make an initial guess, and then iteratively refines the guess. The iterative process involves two steps:
 
 1. A "[procrustes alignment](https://en.wikipedia.org/wiki/Procrustes_analysis)" step where each point is moved slightly to a better location in image space. This might be based on looking for strong edges or other features.
 2. A model adjustment step, where the new positions of all the points are used to make a better guess about the global properties of the shape like scale, position, and orientation.
+
+![AAM](https://www.cs.cmu.edu/~ftorre/Fernando%20De%20la%20Torre_files/research_files/image025.gif)
 
 ASM is extended by [Active Appearance Models](https://en.wikipedia.org/wiki/Active_appearance_model) (AAM), which uses all the features of ASM but also takes into account the texture within the shape (the "appearance"). During the iterative refinement step, AAM will check the current texture against the trained texture, and use that to refine its guess.
 
@@ -159,7 +171,10 @@ But in my opinion, the current de facto standard in the arts for advanced face t
 
 > ...those directly working on face alignment and tracking often find implementing an algorithm from published work to be a daunting task, not least because baseline code against which performance claims can be assessed does not exist. As such, the goal of FaceTracker is to provide source code and pre-trained models that can be used out-of-the-box... ([Jason Saragih](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html))
 
-Both Haar detection and AAM can be "fooled" by non-faces in similar ways to humans. Greg Borenstein has a good study of FaceTracker-based [pareidolia](http://urbanhonking.com/ideasfordozens/2012/01/14/machine-pareidolia-hello-little-fella-meets-facetracker/), while [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) explores the concept with Haar cascades searching through noise for faces.
+![Pareidolia](http://farm8.staticflickr.com/7024/6691020489_c3cebbe9fe.jpg)
+![The Holy Toaster](https://farm1.static.flickr.com/250/456124655_30491edce5.jpg)
+
+Both Haar detection and AAM can be "fooled" by non-faces in similar ways to humans. Greg Borenstein has a good study of FaceTracker-based [pareidolia](http://urbanhonking.com/ideasfordozens/2012/01/14/machine-pareidolia-hello-little-fella-meets-facetracker/) (satirized by Dan Paluska with [The Holy Toaster](http://plainfront.com/theholytoaster/)), while [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) explores the concept with Haar cascades searching through noise for faces.
 
 # Reading Code Together
 
