@@ -1,4 +1,4 @@
-This week we're going to talk about faces. This session has been taught both as part of "[Appropriating New Technologies](https://github.com/kylemcdonald/AppropriatingNewTechnologies)", a half-semester class at ITP; and also as a separate workshop class "Face as Interface". When taught in the context of the longer class, we focus on openFrameworks demos (at the bottom of the page). During the workshop, we focus on [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads) and use the [FaceOSC Processing sketches](https://github.com/kylemcdonald/FaceOSC-Templates) to get us started.
+This week we're going to talk about faces. This page serves both as the course notes for a class in the "[Appropriating New Technologies](https://github.com/kylemcdonald/AppropriatingNewTechnologies)"  half-semester class, and the independent "Face as Interface" workshop.
 
 # Class Notes
 
@@ -178,7 +178,9 @@ Both Haar detection and AAM can be "fooled" by non-faces in similar ways to huma
 
 # Reading Code Together
 
-The best place to get started with face detection is the `opencvHaarFinderExample` that ships with openFrameworks. We'll take a quick look at this and talk about how it's set up.
+If you're following along as part of a "Face as Interface" workshop, we're going to use [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads) and use the [FaceOSC Processing sketches](https://github.com/kylemcdonald/FaceOSC-Templates) to get us started.
+
+Otherwise, if you're following as part of "[Appropriating New Technologies](https://github.com/kylemcdonald/AppropriatingNewTechnologies)" we're going to focus on openFrameworks apps: the best place to get started with face detection in OF is the `opencvHaarFinderExample` that ships with the OF release. We'll take a quick look at this and talk about how it's set up.
 
 FaceTracker is released with a command-line tool, as is commonly done with research-grade computer vision apps. We'll look at this and spend some time talking about how it turned into ofxFaceTracker.
 
