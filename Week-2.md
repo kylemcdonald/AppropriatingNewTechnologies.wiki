@@ -1,4 +1,4 @@
-This week we're going to talk about faces.
+This week we're going to talk about faces. This session has been taught both as part of "[Appropriating New Technologies](https://github.com/kylemcdonald/AppropriatingNewTechnologies)", a half-semester class at ITP; and also as a separate workshop class "Face as Interface". When taught in the context of the longer class, we focus on openFrameworks demos (at the bottom of the page). During the workshop, we focus on [FaceOSC](https://github.com/kylemcdonald/ofxFaceTracker/downloads) and use the [FaceOSC Processing sketches](https://github.com/kylemcdonald/FaceOSC-Templates) to get us started.
 
 # Class Notes
 
