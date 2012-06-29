@@ -8,6 +8,8 @@ _Where the presentation of the video is less important._
 
 [A more perfect union](https://www.youtube.com/watch?v=FWq4lk9JYBM&t=1m15s) (2011) by Luke DuBois
 
+[Face Shift](http://artifacial.org/face_shift) (2005) by Arthur Elsenaar
+
 [Electric Stimulus to Face ‪-test3‬](https://www.youtube.com/watch?v=YxdlYFCp5Ic) (2008) by Daito Manabe
 
 [Amalgamation](https://vimeo.com/32351411) (2011) by Micaël Reynaud and Michael Jang
@@ -33,6 +35,8 @@ _Where the presentation of the work is more important._
 [Tim Hawkinson's piece "Emotor"] (http://www.youtube.com/watch?v=ZVNI6OZwyJc)
 
 [Dis-Armor Project-Krzysztof Wodiczko](http://web.mit.edu/idg/disarmor.html)
+
+[The Varieties of Human Facial Expression](http://artifacial.org/the_varieties) (1997) by Arthur Elsenaar
 
 # Interactive
 
@@ -66,6 +70,8 @@ _Where the work only exists when someone plays with it._
 
 [Eyecode](http://www.flong.com/projects/eyecode/) (2007) Golan Levin, 2007
 
+[rEmote](http://artifacial.org/emote) (1995) by Arthur Elsenaar
+
 # Still
 
 _Where the work does not have a significant temporal component._
@@ -88,3 +94,5 @@ _Where the work does not have a significant temporal component._
 [Jeremy Bailey, Video Paint 3.0 (old news ryte?)] (http://jeremybailey.net/videoPaint3.html)
 
 [Vito Acconci, Pryings (classic)] (http://www.ubu.com/film/acconci_pryings.html)
+
+[Huge Harry: "Towards a Digital Computer with a Human Face"](http://artifacial.org/huge_harry) (1994) by Arthur Elsenaar and Remko Scha
