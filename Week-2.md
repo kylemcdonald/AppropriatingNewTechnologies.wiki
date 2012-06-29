@@ -110,7 +110,7 @@ If an expression changes very slowly, we have difficulty keeping track of the ch
 
 Daito Manabe is obsessed with the idea of expression transfer, and has spent a lot of time sensing and actuating expressions. He is best know for his work [Electric Stimulus to Face -test3](https://www.youtube.com/watch?v=YxdlYFCp5Ic).
 
-![Artifacial](http://www.artifacial.org/assets/images/freedom_of_facial_expression(300).jpg)
+![Artifacial](http://www.artifacial.org/assets/images/freedom_of_facial_expression_now_300.jpg)
 
 The [Artifacial](http://artifacial.org) project by Dutch artist Arthur Elsenaar started in the early 1990's is an extensive artistic research into the externally controlled human face as a site for artistic expression. [video's](http://vimeo.com/artelse)
 
