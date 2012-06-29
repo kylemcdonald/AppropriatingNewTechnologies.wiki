@@ -108,7 +108,13 @@ If an expression changes very slowly, we have difficulty keeping track of the ch
 
 ![Daito](http://www.blogcdn.com/japanese.engadget.com/media/2008/10/smile.jpg)
 
-Daito Manabe is obsessed with the idea of expression transfer, and has spent a lot of time sensing and actuating expressions. He is best know for his work [Electric Stimulus to Face -test3](https://www.youtube.com/watch?v=YxdlYFCp5Ic). Consider expression transfer in the context of our natural [empathic response to pain](http://www.livescience.com/1628-study-people-literally-feel-pain.html).
+Daito Manabe is obsessed with the idea of expression transfer, and has spent a lot of time sensing and actuating expressions. He is best know for his work [Electric Stimulus to Face -test3](https://www.youtube.com/watch?v=YxdlYFCp5Ic).
+
+![Artifacial](http://www.artifacial.org/assets/images/FREEDOM_OF_FACIAL_EXPRESSION_NOW3.jpg)
+
+The [Artifacial](http://artifacial.org) project by Dutch artist Arthur Elsenaar started in the early 1990's is an extensive artistic research into the externally controlled human face as a site for artistic expression. [video's](http://vimeo.com/artelse)
+
+Consider expression transfer in the context of our natural [empathic response to pain](http://www.livescience.com/1628-study-people-literally-feel-pain.html).
 
 ## Averaging, Normalization, and Comparison of Faces
 
