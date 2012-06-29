@@ -112,7 +112,7 @@ Daito Manabe is obsessed with the idea of expression transfer, and has spent a l
 
 ![Artifacial](http://www.artifacial.org/assets/images/freedom_of_facial_expression_now_300.jpg)
 
-The [Artifacial](http://artifacial.org) project by Dutch artist Arthur Elsenaar started in the early 90s is an extensive artistic research into the externally controlled human face as a site for artistic expression. Some of Elsenaar's work draws on traditional formal structure such as [phasing](https://vimeo.com/28058103).
+The [Artifacial](http://artifacial.org) project by Dutch artist Arthur Elsenaar started in the 90s (performed as early as [1995](https://vimeo.com/27551354)) is an extensive artistic research into the externally controlled human face as a site for artistic expression. Some of Elsenaar's work draws on traditional formal structure such as [phasing](https://vimeo.com/28058103).
 
 Consider expression transfer in the context of our natural [empathic response to pain](http://www.livescience.com/1628-study-people-literally-feel-pain.html).
 
