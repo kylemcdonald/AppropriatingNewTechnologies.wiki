@@ -36,7 +36,7 @@ When talking about computers vision and faces, there are three major modifiers o
 
 When you start talking about properties of the face itself, you will also hear:
 
-![Pose estimation](http://yangxu.me/LocalImage/experience/pose_img.png)
+![Pose estimation](http://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/6DOF_en.jpg/330px-6DOF_en.jpg)
 
 * _Pose_ describes the position and orientation of the face.
 
