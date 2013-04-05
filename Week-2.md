@@ -100,11 +100,13 @@ In the late 1960s, he continued his research with Wallace Friesen, and they spen
 
 > "What we discovered is that that expression alone is sufficient to create marked changes in the autonomic nervous system. When this first occurred, we were stunned. We weren't expecting this at all. And it happened to both of us. We felt terrible . What we were generating was sadness, anguish. And when I lower my brows, which is four, and raise the upper eyelid, which is five, and narrow the eyelids, which is seven, and press the lips together, which is twenty-four, I' m generating anger. My heartbeat will go up ten to twelve beats. My hands will get hot. As I do it, I can't disconnect from the system. It's very unpleasant, very unpleasant." (Paul Ekman in[The Naked Face](http://www.gladwell.com/2002/2002_08_05_a_face.htm))
 
-Some of the expressions described by FACS occur for very short bursts of time like 1/15th or 1/25th of a second. These are called[microexpressions](https://en.wikipedia.org/wiki/Microexpression). There are apocryphal stories, and some scientific studies, about "[truth wizards](https://en.wikipedia.org/wiki/Wizards_Project)"; a 1 in 1000 trait that allows people to identify these microexpressions and make insightful judgements about whether someone is lying.
+Some of the expressions described by FACS occur for very short bursts of time like 1/15th or 1/25th of a second. These are called [microexpressions](https://en.wikipedia.org/wiki/Microexpression). There are apocryphal stories, and some scientific studies, about "[truth wizards](https://en.wikipedia.org/wiki/Wizards_Project)"; a 1 in 1000 trait that allows people to identify these microexpressions and make insightful judgements about whether someone is lying.
 
 Ken Perlin has a [great example](http://mrl.nyu.edu/~perlin/facedemo/) of a randomized FACS system. I've done some experiments with [randomized, unshaded FACS systems](http://www.openprocessing.org/visuals/?visualID=2062) and using [FFT bins to determine the action unit weights](http://www.openprocessing.org/visuals/?visualID=2067).
 
 If an expression changes very slowly, we have difficulty keeping track of the change. This is called [change blindness to gradual face changes](http://srsc.ulb.ac.be/axcwww/papers/pdf/06-PB.pdf).
+
+If we maintain an expression for too long because our environment requires it, we can start to have emotional trauma. This is a documented problem in the service industry in Japan and Korea where employees are expected to constantly maintain smiles, creating a disorder called [smile mask syndrome](http://en.wikipedia.org/wiki/Smile_mask_syndrome).
 
 ![Daito](http://www.blogcdn.com/japanese.engadget.com/media/2008/10/smile.jpg)
 
