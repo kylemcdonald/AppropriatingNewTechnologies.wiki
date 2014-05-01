@@ -90,6 +90,8 @@ Today, the combination of face detection with publicly available social network 
 
 Reading [more of this research](https://www.blackhat.com/docs/webcast/acquisti-face-BH-Webinar-2012-out.pdf) there's a Catch-22: the reason they can do this kind of matching is because there's a ton of data online, but in the future it will take more time to match people because there will be too much data online. As an aside, it's worth noting that that this research is partially funded by the U.S. Army Research Office.
 
+As of early 2014, the FBI has been assembling a [database of faces totaling 52 million photos](https://www.eff.org/deeplinks/2014/04/fbi-plans-have-52-million-photos-its-ngi-face-recognition-database-next-year). 1 million of those photos come from unidentified sources.
+
 This kind of research is dispersing into pop culture with games like [Watch Dogs](https://www.youtube.com/watch?v=xU7WGAJPRRw). 
 
 ## Science of the Face
