@@ -120,6 +120,8 @@ The [Artifacial](http://artifacial.org) project by Dutch artist Arthur Elsenaar 
 
 Consider expression transfer in the context of our natural [empathic response to pain](http://www.livescience.com/1628-study-people-literally-feel-pain.html).
 
+In April 2014 researchers at UCSD demonstrated a system that was [85% accurate at discerning "genuine pain" from "fake pain"](http://well.blogs.nytimes.com/2014/04/28/reading-pain-in-a-human-face/) in facial expressions. Humans can only guess [slightly above chance](http://www.cell.com/current-biology/abstract/S0960-9822(14)00147-X?cc=y?cc=y).
+
 ## Averaging, Normalization, and Comparison of Faces
 
 ![Jason Salavon](http://salavon.com/site_media/cache/58/f7/58f7e16d397231c46adfcdb10220208e.jpg)
