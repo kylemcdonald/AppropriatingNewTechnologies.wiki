@@ -90,7 +90,7 @@ Today, the combination of face detection with publicly available social network 
 
 Reading [more of this research](https://www.blackhat.com/docs/webcast/acquisti-face-BH-Webinar-2012-out.pdf) there's a Catch-22: the reason they can do this kind of matching is because there's a ton of data online, but in the future it will take more time to match people because there will be too much data online. As an aside, it's worth noting that that this research is partially funded by the U.S. Army Research Office.
 
-As of early 2014, the FBI has been assembling a [database of faces totaling 52 million photos](https://www.eff.org/deeplinks/2014/04/fbi-plans-have-52-million-photos-its-ngi-face-recognition-database-next-year). 1 million of those photos come from unidentified sources.
+As of early 2014, the FBI has been assembling a [database of faces totaling 52 million photos](https://www.eff.org/deeplinks/2014/04/fbi-plans-have-52-million-photos-its-ngi-face-recognition-database-next-year). 1 million of those photos come from unidentified sources. While the NSA intercepts "millions of images per day" and at least 55,000 of those are suitable for facial recognition according to [documents leaked by Snowden](http://www.nytimes.com/2014/06/01/us/nsa-collecting-millions-of-faces-from-web-images.html?_r=0), which would put the NSA's independent collection in a similar order of magnitude to the FBI's.
 
 This kind of research is dispersing into pop culture with games like [Watch Dogs](https://www.youtube.com/watch?v=xU7WGAJPRRw). 
 
