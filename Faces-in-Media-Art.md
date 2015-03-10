@@ -78,7 +78,7 @@ _Where the work does not have a significant temporal component._
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
 
-[Face Corset-Paddy Hartley- kind of kitschy but interesting] (http://www.paddyhartley.com/face-corset/face-corset/)
+[Face Corset-Paddy Hartley- kind of kitschy but interesting] (http://paddyhartley.com/face-corsets-phase-1/)
 
 [The Interstitial Space Helmet (ISH)-James Auger and Jimmy Loizeau](http://www.auger-loizeau.com/index.php?id=8)
 
