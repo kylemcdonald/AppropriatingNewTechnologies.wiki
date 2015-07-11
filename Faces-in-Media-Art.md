@@ -77,7 +77,7 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [ Ann Hamilton- Photographer uses mouth as a camera](http://www.petapixel.com/2011/06/13/photographer-uses-mouth-as-a-camera/)
 
-[ Hyungkoo Lee- Objectuals](http://www.lilyandlamb.com/1/post/2011/7/hyungkoo-lee-the-objectuals.html)
+[Objectuals](http://hyungkoolee.kr/portfolio-category/the-objectuals/) by Hyungkoo Lee
 
 [ Ashkan Honarvar - Faces series](http://www.ashkanhonarvar.com/?page_id=370)
 
