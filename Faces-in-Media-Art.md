@@ -2,8 +2,6 @@ The scope of these links is approximately bound to works that deal with recognit
 
 # Video
 
-_Where the presentation of the video is less important._
-
 [Cheese](http://www.christian-moeller.com/display.php?project_id=36) (2003) by Christian Möller
 
 [A more perfect union](https://www.youtube.com/watch?v=FWq4lk9JYBM&t=1m15s) (2011) by Luke DuBois
@@ -26,8 +24,6 @@ _Where the presentation of the video is less important._
 
 # Installation
 
-_Where the presentation of the work is more important._
-
 [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) (2008) by Alan Dunning and Paul Woodrow
 
 [Drive](http://www.medienkunstnetz.de/works/drive/images/1/) (1998) by Jordan Crandall
@@ -38,9 +34,8 @@ _Where the presentation of the work is more important._
 
 [The Varieties of Human Facial Expression](http://artifacial.org/the_varieties) (1997) by Arthur Elsenaar
 
+[Stranger Visions](http://deweyhagborg.com/strangervisions/portraits.html) by Heather Dewey-Hagborg
 # Interactive
-
-_Where the work only exists when someone plays with it._
 
 [re:face](http://www.flong.com/projects/reface/) (2007) by Tmema (Golan Levin & Zachary Lieberman)
 
@@ -73,8 +68,6 @@ _Where the work only exists when someone plays with it._
 [rEmote](http://artifacial.org/emote) (1995) by Arthur Elsenaar
 
 # Still
-
-_Where the work does not have a significant temporal component._
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
 
