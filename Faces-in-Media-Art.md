@@ -71,13 +71,13 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
 
-[Face Corset-Paddy Hartley- kind of kitschy but interesting] (http://paddyhartley.com/face-corsets-phase-1/)
+[Face Corset] (https://paddy-hartley.squarespace.com/face-corsets) by Paddy Hartley
 
 [The Interstitial Space Helmet (ISH)-James Auger and Jimmy Loizeau](http://www.auger-loizeau.com/index.php?id=8)
 
 [ Ann Hamilton- Photographer uses mouth as a camera](http://www.petapixel.com/2011/06/13/photographer-uses-mouth-as-a-camera/)
 
-[Objectuals](http://hyungkoolee.kr/portfolio-category/the-objectuals/) by Hyungkoo Lee
+[The Objectuals](http://hyungkoolee.kr/portfolio-category/the-objectuals/) by Hyungkoo Lee
 
 [ Ashkan Honarvar - Faces series](http://www.ashkanhonarvar.com/?page_id=370)
 
