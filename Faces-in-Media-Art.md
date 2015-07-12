@@ -97,6 +97,8 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [CV Dazzle](http://cvdazzle.com/) (2010) Adam Harvey
 
+[Facial Weaponization Suite](http://www.zachblas.info/projects/facial-weaponization-suite/) (2011-2014) Zach Blas
+
 [OMOTE](https://vimeo.com/103425574) (2014) Nobumichi Asai et al. Augmented face projection. 
 
 [Chase no Face](https://vimeo.com/26649425) (2012) Zach Lieberman, Francisco Zamorano, Andy Wallace, and Michelle Calabro. Augmented face projection.
