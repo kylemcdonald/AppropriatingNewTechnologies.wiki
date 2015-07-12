@@ -2,6 +2,8 @@ The scope of these links is approximately bound to works that deal with recognit
 
 # Video
 
+[Three Transitions (2nd Transition)](https://www.youtube.com/watch?v=Ar99AfOJ2o8&t=1m38s) (1973) by Peter Campus
+
 [Cheese](http://www.christian-moeller.com/display.php?project_id=36) (2003) by Christian Möller
 
 [A more perfect union](https://www.youtube.com/watch?v=FWq4lk9JYBM&t=1m15s) (2011) by Luke DuBois
