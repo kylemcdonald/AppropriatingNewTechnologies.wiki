@@ -94,3 +94,5 @@ The scope of these links is approximately bound to works that deal with recognit
 [Huge Harry: "Towards a Digital Computer with a Human Face"](http://artifacial.org/huge_harry) (1994) by Arthur Elsenaar and Remko Scha
 
 [CV Dazzle](http://cvdazzle.com/) (2010) Adam Harvey
+
+[OMOTE](https://vimeo.com/103425574) (2014) Nobumichi Asai et al. Augmented face projection. 
