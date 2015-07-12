@@ -74,6 +74,8 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [rEmote](http://artifacial.org/emote) (1995) by Arthur Elsenaar
 
+[All the Universe is Full of the Lives of Perfect Creatures](http://www.gravitytrap.com/artwork/perfect-creatures) by Karolina Soebecka.
+
 # Still
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
