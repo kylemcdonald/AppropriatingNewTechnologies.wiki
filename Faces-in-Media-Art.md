@@ -35,6 +35,9 @@ The scope of these links is approximately bound to works that deal with recognit
 [The Varieties of Human Facial Expression](http://artifacial.org/the_varieties) (1997) by Arthur Elsenaar
 
 [Stranger Visions](http://deweyhagborg.com/strangervisions/portraits.html) by Heather Dewey-Hagborg
+
+[Data Masks](http://www.sterlingcrispin.com/data-masks.html) (2013) by Sterling Crispin
+
 # Interactive
 
 [re:face](http://www.flong.com/projects/reface/) (2007) by Tmema (Golan Levin & Zachary Lieberman)
@@ -66,8 +69,6 @@ The scope of these links is approximately bound to works that deal with recognit
 [Eyecode](http://www.flong.com/projects/eyecode/) (2007) Golan Levin, 2007
 
 [rEmote](http://artifacial.org/emote) (1995) by Arthur Elsenaar
-
-[Data Masks](http://www.sterlingcrispin.com/data-masks.html) (2013) by Sterling Crispin
 
 # Still
 
