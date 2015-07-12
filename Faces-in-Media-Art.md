@@ -67,6 +67,8 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [rEmote](http://artifacial.org/emote) (1995) by Arthur Elsenaar
 
+[Data Masks](http://www.sterlingcrispin.com/data-masks.html) (2013) by Sterling Crispin
+
 # Still
 
 [The Class of 1988 & The Class of 1967](http://salavon.com/work/Class/grid/4/) (1998) by Jason Salavon
@@ -81,7 +83,7 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [ Ashkan Honarvar - Faces series](http://www.ashkanhonarvar.com/?page_id=370)
 
-# Performance
+# Performance/Intervention
 [Jack Kalish - Sound Affects](http://vimeo.com/33884207)
 
 [Jeremy Bailey, Video Paint 3.0 (old news ryte?)] (http://jeremybailey.net/videoPaint3.html)
@@ -89,3 +91,5 @@ The scope of these links is approximately bound to works that deal with recognit
 [Vito Acconci, Pryings (classic)] (http://www.ubu.com/film/acconci_pryings.html)
 
 [Huge Harry: "Towards a Digital Computer with a Human Face"](http://artifacial.org/huge_harry) (1994) by Arthur Elsenaar and Remko Scha
+
+[CV Dazzle](http://cvdazzle.com/) (2010) Adam Harvey
