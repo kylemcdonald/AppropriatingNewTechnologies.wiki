@@ -104,3 +104,7 @@ The scope of these links is approximately bound to works that deal with recognit
 [OMOTE](https://vimeo.com/103425574) (2014) Nobumichi Asai et al. Augmented face projection. 
 
 [Chase no Face](https://vimeo.com/26649425) (2012) Zach Lieberman, Francisco Zamorano, Andy Wallace, and Michelle Calabro. Augmented face projection.
+
+[Face Weaponization Suite](http://www.zachblas.info/projects/facial-weaponization-suite/) (2011-2014) by Zach Blas
+
+[Surgery-Performances](http://www.orlan.eu/works/performance-2/) (1990-1993) by Orlan
