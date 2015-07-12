@@ -40,6 +40,8 @@ The scope of these links is approximately bound to works that deal with recognit
 
 [Data Masks](http://www.sterlingcrispin.com/data-masks.html) (2013) by Sterling Crispin
 
+[Face Substitution](https://vimeo.com/29348533) (2012) by Arturo Castro & Kyle McDonald
+
 # Interactive
 
 [re:face](http://www.flong.com/projects/reface/) (2007) by Tmema (Golan Levin & Zachary Lieberman)
