@@ -48,7 +48,7 @@ When you start talking about properties of the face itself, you will also hear:
 
 > Despite the fact that other methods of identification (such as fingerprints, or iris scans) can be more accurate, face recognition has always remains a major focus of research because of its non-invasive nature and because it is people's primary method of person identification. ([Tanzeem Choudhury](http://vismod.media.mit.edu/tech-reports/TR-516/node7.html))
 
-As early as the 1960s, computers were aiding humans with face identification. [Woodrow Bledsoe](https://www.utexas.edu/faculty/council/1998-1999/memorials/Bledsoe/bledsoe.html) was one of the original researchers. In 1959 he worked on letter recognition using photocell mosaics at Sandia Corporation. In 1964/65 he worked with Helen Chan and Charles Bisson on the first face recognition algorithms at Panoramic Research, Inc. The algorithms were based on matching image that were manually marked up, so it worked but didn't scale well. Not very much of this work was published, "because the funding was provided by an unnamed intelligence agency that did not allow much publicity".
+As early as the 1960s, computers were aiding humans with face identification. [Woodrow Bledsoe](https://www.utexas.edu/faculty/council/1998-1999/memorials/Bledsoe/bledsoe.html) was one of the original researchers. In 1959 he worked on letter recognition using photocell mosaics at Sandia Corporation. In 1964/65 he worked with Helen Chan and Charles Bisson on the first face recognition algorithms at Panoramic Research, Inc. The algorithms were based on matching image that were manually marked up, so it worked but didn't scale well. Not very much of this work was published, "because the funding was provided by an unnamed intelligence agency that did not allow much publicity". This organization is [now known to be the CIA](https://archive.org/details/firstfacialrecognitionresearch), operating through the "King-Hurley Research group" front.
 
 In 1988/89 researchers developed techniques for automatically recognizing faces if the face was already aligned and normalized. They used techniques like principal components analysis, and neural networks for classification. In 1991 this technique was extended to face detection.
 
@@ -76,7 +76,7 @@ One of the developers of the system downplayed the privacy issues:
 
 > It's not automatically adding people to the database. It's simply matching faces in field-of-view against known criminals, or in the case of access control, employees who have access. So no one's privacy is at stake, except for the privacy of criminals and intruders. ([Frances Zelazney](http://articles.cnn.com/2001-07-17/tech/face.time.idg_1_facial-recognition-biometrics-market-physical-access-control/2?_s=PM:TECH))
 
-A more complete technical overview of the system used at the Super Bowl is available from [Security Solutions](http://securitysolutions.com/mag/security_looking_faces_super/). Due to complaints and false positives, the system was not used in 2002. Instead, the Super Bowl was designated a [National Special Security Event](https://en.wikipedia.org/wiki/National_Security_Special_Event) , for which the Secret Service provides security, frequently employing snipers and other unusual force.
+A more complete technical overview of the system used at the Super Bowl is available from [Security Solutions](http://securitysolutions.com/mag/security_looking_faces_super/). Due to complaints and false positives, the system was not used in 2002. Instead, the Super Bowl was designated a [National Special Security Event](https://en.wikipedia.org/wiki/National_Security_Special_Event), for which the Secret Service provides security, frequently employing snipers and other unusual force.
 
 The city of Tampa, where the 2001 Super Bowl was held, [spent $8 million in federal grants](http://www.tampabay.com/news/publicsafety/crime/article1019492.ece) to improve the system and now has officers regularly using it at traffic stops. While there were no arrests at the Super Bowl, the system has since aided in more than 500 arrests. In late 2001 the ACLU released an amazing anti-surveillance opinion piece called [Your Face Is Not a Bar Code: Arguments Against Automatic Face Recognition in Public Places](http://polaris.gseis.ucla.edu/pagre/bar-code.html), but in 2008, they changed their opinion:
 
@@ -92,7 +92,9 @@ Reading [more of this research](https://www.blackhat.com/docs/webcast/acquisti-f
 
 As of early 2014, the FBI has been assembling a [database of faces totaling 52 million photos](https://www.eff.org/deeplinks/2014/04/fbi-plans-have-52-million-photos-its-ngi-face-recognition-database-next-year). 1 million of those photos come from unidentified sources. While the NSA intercepts "millions of images per day" and at least 55,000 of those are suitable for facial recognition according to [documents leaked by Snowden](http://www.nytimes.com/2014/06/01/us/nsa-collecting-millions-of-faces-from-web-images.html?_r=0), which would put the NSA's independent collection in a similar order of magnitude to the FBI's.
 
-This kind of research is dispersing into pop culture with games like [Watch Dogs](https://www.youtube.com/watch?v=xU7WGAJPRRw). 
+This kind of research started dispersing into pop culture around 2012 with games like [Watch Dogs](https://www.youtube.com/watch?v=xU7WGAJPRRw).
+
+In 2015 a new large-scale face recognition dataset was released called [CelebA](http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html) containing 10k identities across 200k images, with a variety of binary annotations (glasses, hat, blond, facial hair, etc.)
 
 ## Science of the Face
 
