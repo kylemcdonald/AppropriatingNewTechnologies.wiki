@@ -140,7 +140,7 @@ And keep in mind, you don't have to warp peoples faces using a computer. You can
 
 [The Machine Perception Toolbox (MPT)](http://mplab.ucsd.edu/grants/project1/free-software/mptwebsite/introduction.html) is a computer vision toolkit from UCSD. One of the unofficial releases supported smile detection, but there was no documentation. Theo Watson studied the structure of MPT and got an example compiling, eventually creating two wrappers (ofxSmile and ofxBlink) that used the undocumented features. From this wrapper came [Autosmiley](http://fffff.at/auto-smiley/), then I collaborated with Theo on [Happy Things](http://kylemcdonald.net/happythings/?mode=each).
 
-![Cheese](http://mpt4u.com/wp-content/uploads/2009/04/cheese-black.jpg)
+![Cheese](http://www.jmcolberg.com/weblog/archives/ChristianMoeller.jpg)
 
 In 2003, the researchers behind MPT worked with Christian Moeller on "[Cheese](http://www.christian-moeller.com/display.php?project_id=36)", one of the best commentaries on computational face analysis yet.
 
