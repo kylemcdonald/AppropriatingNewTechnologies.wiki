@@ -164,7 +164,7 @@ You repeat this process for all the different features (there are thousands of t
 
 Haar detection will only tell you if and where a face is present, and how large it is. It doesn't know anything about orientation, the outline, or the expression.
 
-![ASM](https://web.archive.org/web/20160128145116/http://www.mathworks.com/matlabcentral/fx_files/30845/2/screenshot.png)
+![ASM](http://www.maths.lth.se/matematiklth/personal/calle/figs/shape_model_data_example.png)
 
 [Active Shape Models](https://en.wikipedia.org/wiki/Active_shape_model) (ASM) are an advanced detection technique that tries to fit a shape to an object. It uses external information (like Haar detection) to make an initial guess, and then iteratively refines the guess. The iterative process involves two steps:
 
