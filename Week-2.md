@@ -94,8 +94,6 @@ As of early 2014, the FBI has been assembling a [database of faces totaling 52 m
 
 This kind of research started dispersing into pop culture around 2012 with games like [Watch Dogs](https://www.youtube.com/watch?v=xU7WGAJPRRw).
 
-In 2015 a new large-scale face recognition dataset was released called [CelebA](http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html) containing 10k identities across 200k images, with a variety of binary annotations (glasses, hat, blond, facial hair, etc.)
-
 ## Science of the Face
 
 In the early 1960s, Paul Ekman set out to discover whether facial expressions for communicating emotions are universal or cultural. He travelled the world with photographs of distinct faces, even traveling to remote locations, and found that they were interpreted consistently.
@@ -179,7 +177,7 @@ With ASM and AAM, it is possible to recover not just the position and scale of a
 
 The original ASM implementation was written in 1995 for [Matlab](http://www.mathworks.com/matlabcentral/fileexchange/26706-active-shape-model-asm-and-active-appearance-model-aam), and AAM was [introduced by the same authors in 1998](http://www.cs.cmu.edu/~efros/courses/AP06/Papers/cootes-eccv-98.pdf).  The authors have also posted [explanations of the techniques](http://www.isbe.man.ac.uk/~bim//Models/index.html) as well as [software](http://www.isbe.man.ac.uk/~bim/software/am_tools_doc/index.html) for "research/non-commercial" use.
 
-A number of different ASM and AAM implementations exist. Two significant open source contributions are [aamlib](https://code.google.com/p/aamlib-opencv/) (poor accuracy) and [Stasm](http://www.milbo.users.sonic.net/stasm/index.html) (not quite realtime). A leading commercial implementation is [FaceAPI](http://www.seeingmachines.com/product/faceapi/), which recently started offering a free non-commercial version, presumably to compete with the other available open source software.
+A number of different ASM and AAM implementations exist. Two significant open source contributions are [aamlib](https://code.google.com/p/aamlib-opencv/) (poor accuracy) and [Stasm](http://www.milbo.users.sonic.net/stasm/index.html) (not quite realtime). A leading commercial implementation is FaceAPI by [Seeing Machines](http://www.seeingmachines.com/), which for some time offered a free non-commercial version, presumably to compete with the other available open source software.
 
 But in my opinion, the current de facto standard in the arts for advanced face tracking is Jason Saragih's [FaceTracker](http://web.mac.com/jsaragih/FaceTracker/FaceTracker.html) library, which is a beautiful implementation of ASM using OpenCV 2.0, trained on the CMU [MultiPIE](http://www.multipie.org/) database. The best reference for understanding how it works in detail is his most recent article on face tracking, [Deformable Model Fitting by Regularized Landmark Mean-Shift](http://www.springerlink.com/content/n6vn3r6178181260/). Jason wrote FaceTracker to fill a gap in available ASM implementations:
 
@@ -189,6 +187,26 @@ But in my opinion, the current de facto standard in the arts for advanced face t
 ![The Holy Toaster](https://farm1.static.flickr.com/250/456124655_30491edce5.jpg)
 
 Both Haar detection and AAM can be "fooled" by non-faces in similar ways to humans. Greg Borenstein has a good study of FaceTracker-based [pareidolia](http://urbanhonking.com/ideasfordozens/2012/01/14/machine-pareidolia-hello-little-fella-meets-facetracker/) (satirized by Dan Paluska with [The Holy Toaster](http://plainfront.com/theholytoaster/)), while [Ghosts in the Machine](http://people.ucalgary.ca/~einbrain/new/text/ghosts_in_the_machine.html) explores the concept with Haar cascades searching through noise for faces.
+
+# Updates (2017)
+
+Since originally preparing this document in 2012, there have been some big changes in face analysis.
+
+In 2014 Facebook introduced [DeepFace](https://research.fb.com/publications/deepface-closing-the-gap-to-human-level-performance-in-face-verification/) which they described as "Closing the Gap to Human-Level Performance in Face Verification". DeepFace was trained on [Labeled Faces in the Wild](http://vis-www.cs.umass.edu/lfw/) (LFW), a 2007 collection of 13,000 images of 1,680 people, used for face recognition and verification. Verification is slightly different than recognition: while recognition is about identifying who is in a photo, verification is about asking whether two photos are the same person or not. DeepFace is one of the first in a new generation of recognition techniques based primarily on deep learning (neural networks). DeepFace achieves 97% accuracy on the LFW benchmark.
+
+Also in 2014, Davis King released a realtime [open source face landmark detector](http://blog.dlib.net/2014/08/real-time-face-pose-estimation.html) as part of [dlib](http://dlib.net/). Unlike Jason Saragih's FaceTracker, dlib's landmark detector works on a frame-by-frame basis meaning that there can be some jitter or inconsistency over time when tracking faces in video.
+
+In 2015 a new large-scale face recognition dataset was released called [CelebA](http://mmlab.ie.cuhk.edu.hk/projects/CelebA.html) containing 10k identities across 200k images, with a variety of binary annotations (glasses, hat, blond, facial hair, etc.) This has been used by researchers for training generative models of faces using a variational autoencoders (VAEs) or generative adversarial networks (GANs), including the work of Tom White with "[facegrid](http://projects.drib.net/facegrid)".
+
+In 2016 a number of companies started offering face recognition and analysis APIs.
+
+* [Face++ Cognitive Services](https://www.faceplusplus.com/)
+* [Kairos Face Recognition](https://www.kairos.com/face-recognition-api)
+* [Microsoft Face API](https://azure.microsoft.com/en-us/services/cognitive-services/face/)
+* [Sighthound Cloud](https://www.sighthound.com/products/cloud)
+* [IBM Watson Visual Recognition](https://visual-recognition-demo.mybluemix.net/)
+
+In 2017 Davis King released [code and a trained model for face recognition and verification](http://blog.dlib.net/2017/02/high-quality-face-recognition-with-deep.html) that is competitive with Facebook's DeepFace as part of [dlib](http://dlib.net/). dlib achieves 99% accuracy on the LFW benchmark. With dlib it's possible to do face detection, landmark detection, and recognition in one package, making a variety of applications incredibly straightforward. Here is an example of [finding the person who looks most or least like the others in a photo](https://github.com/kylemcdonald/ml-examples/blob/master/workshop/faces/Face%20Detection%2C%20Tracking%2C%20and%20Recognition.ipynb).
 
 # Reading Code Together
 
