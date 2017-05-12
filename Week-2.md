@@ -112,7 +112,7 @@ If we maintain an expression for too long because our environment requires it, w
 
 ![Daito](http://www.blogcdn.com/japanese.engadget.com/media/2008/10/smile.jpg)
 
-Daito Manabe is obsessed with the idea of expression transfer, and has spent a lot of time sensing and actuating expressions. He is best know for his work [Electric Stimulus to Face -test3](https://www.youtube.com/watch?v=YxdlYFCp5Ic).
+Daito Manabe is obsessed with the idea of expression transfer, and has spent a lot of time sensing and actuating expressions. He is best know for his work [Electric Stimulus to Face -test3](https://www.youtube.com/watch?v=YxdlYFCp5Ic). He has also created multiple videos where he controls multiple faces in unison, either through video editing ([electric stimulus to face -test4](https://www.youtube.com/watch?v=pLAma-lrJRM&t=73s)) or with simultaneous control ([copy my facial expression into my friends' -test 0](https://www.youtube.com/watch?v=VtRVvBSbonk)).
 
 ![Artifacial](http://www.artifacial.org/assets/images/freedom_of_facial_expression_now_300.jpg)
 
